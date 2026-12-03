@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chatbot AI giúp shop bán lẻ tự động chăm sóc khách 24/7 — Leo Studio</title>
+  <meta name="description" content="Khám phá cách chatbot AI giúp shop thời trang, mỹ phẩm, đồ gia dụng tự động trả lời khách hàng lúc 2 giờ sáng, giảm 80% thời gian nhắn tin, tăng đơn hàng mà không cần thuê thêm nhân viên." />
+  <meta property="og:title" content="Chatbot AI giúp shop bán lẻ tự động chăm sóc khách 24/7" />
+  <meta property="og:description" content="Shop bán online đang mất đơn vì trả lời chậm? Chatbot AI là giải pháp — chăm sóc khách 24/7, tự báo giá, tự chốt đơn." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://leo-studio.pages.dev/blog/ai-chatbot-shop-ban-le.html" />
+  <meta property="og:image" content="https://leo-studio.pages.dev/images/blog/blog-chatbot.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://leo-studio.pages.dev/images/blog/blog-chatbot.jpg" />
+  <meta name="author" content="Leo — Leo Studio" />
+  <link rel="canonical" href="https://leo-studio.pages.dev/blog/ai-chatbot-shop-ban-le.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Chatbot AI giúp shop bán lẻ tự động chăm sóc khách hàng 24/7 — không cần thuê thêm nhân viên",
+    "author": { "@type": "Person", "name": "Leo", "url": "https://leo-studio.pages.dev" },
+    "publisher": { "@type": "Organization", "name": "Leo Studio", "url": "https://leo-studio.pages.dev" },
+    "datePublished": "2026-05-27",
+    "description": "Chatbot AI giúp shop bán lẻ tự động trả lời, báo giá, chốt đơn 24/7 mà không cần nhân viên online liên tục.",
+    "url": "https://leo-studio.pages.dev/blog/ai-chatbot-shop-ban-le.html"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0a0a0a;
+      --bg-soft: #111;
+      --card: #161616;
+      --card-hover: #1c1c1c;
+      --border: #262626;
+      --border-strong: #333;
+      --text: #f5f5f5;
+      --muted: #a1a1a1;
+      --muted-2: #6b6b6b;
+      --accent: #ff6b35;
+      --accent2: #ff8c42;
+      --accent-soft: rgba(255, 107, 53, 0.12);
+      --accent-glow: rgba(255, 107, 53, 0.35);
+    }
+    body { background: var(--bg); color: var(--text); font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.7; font-size: 1rem; }
+    ::selection { background: var(--accent); color: #000; }
+
+    /* NAV — match main site */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0;
+      padding: 14px 0;
+      background: rgba(10, 10, 10, 0.75);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      z-index: 100;
+    }
+    nav .nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; }
+    .logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700; font-size: 1.15rem;
+      display: flex; align-items: center; gap: 8px;
+      color: var(--text); text-decoration: none;
+    }
+    .logo .dot {
+      width: 10px; height: 10px;
+      background: var(--accent);
+      border-radius: 50%;
+      box-shadow: 0 0 12px var(--accent-glow);
+      animation: pulse 2.4s infinite;
+    }
+    @keyframes pulse { 50% { opacity: 0.3; transform: scale(0.85); } }
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta { padding: 8px 16px; background: var(--accent); color: #000 !important; border-radius: 6px; font-weight: 600; }
+
+    /* LAYOUT */
+    .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+    /* HERO */
+    .hero { padding: 96px 0 40px; border-bottom: 1px solid var(--border); }
+    .category-tag { display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); background: rgba(255,107,53,0.1); border: 1px solid rgba(255,107,53,0.25); padding: 4px 12px; border-radius: 99px; margin-bottom: 20px; }
+    .hero h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; line-height: 1.25; margin-bottom: 16px; }
+    .hero-meta { font-size: 0.85rem; color: var(--muted); display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; }
+    .hero-meta span { display: flex; align-items: center; gap: 6px; }
+    .hero-lead { font-size: 1.1rem; color: #ccc; line-height: 1.7; padding: 20px; background: var(--card); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; }
+
+    /* ARTICLE BODY */
+    article { padding: 40px 0 64px; }
+    h2 { font-size: 1.4rem; font-weight: 700; margin: 40px 0 16px; color: var(--text); }
+    h3 { font-size: 1.1rem; font-weight: 600; margin: 28px 0 12px; color: var(--accent2); }
+    p { margin-bottom: 18px; color: #ccc; }
+    strong { color: var(--text); }
+    ul, ol { padding-left: 24px; margin-bottom: 18px; color: #ccc; }
+    li { margin-bottom: 8px; line-height: 1.65; }
+    li::marker { color: var(--accent); }
+
+    /* HIGHLIGHT BOX */
+    .highlight { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 28px 0; }
+    .highlight.orange { border-left: 3px solid var(--accent); }
+    .highlight p { margin-bottom: 0; }
+
+    /* STAT ROW */
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 28px 0; }
+    .stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; text-align: center; }
+    .stat-num { font-size: 1.8rem; font-weight: 800; color: var(--accent); line-height: 1; margin-bottom: 6px; }
+    .stat-label { font-size: 0.8rem; color: var(--muted); }
+
+    /* COMPARISON TABLE */
+    table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 0.9rem; }
+    th { background: var(--card); color: var(--text); padding: 12px 16px; text-align: left; border-bottom: 2px solid var(--accent); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    td { padding: 12px 16px; border-bottom: 1px solid var(--border); color: #ccc; }
+    tr:last-child td { border-bottom: none; }
+    .check { color: #10b981; font-weight: 700; }
+    .cross { color: #ef4444; }
+
+    /* CTA */
+    .cta-box { background: linear-gradient(135deg, rgba(255,107,53,0.12), rgba(255,140,66,0.06)); border: 1px solid rgba(255,107,53,0.3); border-radius: 16px; padding: 36px 32px; text-align: center; margin: 48px 0 0; }
+    .cta-box h3 { font-size: 1.3rem; margin-bottom: 10px; color: var(--text); }
+    .cta-box p { color: var(--muted); margin-bottom: 24px; font-size: 0.95rem; }
+    .btn { display: inline-block; padding: 13px 28px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: all 0.2s; }
+    .btn-primary { background: var(--accent); color: #000; }
+    .btn-primary:hover { background: var(--accent2); transform: translateY(-1px); }
+    .btn-ghost { border: 1px solid var(--border); color: var(--text); margin-left: 12px; }
+    .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* AUTHOR */
+    .author-card { display: flex; gap: 16px; align-items: flex-start; padding: 24px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; margin-top: 48px; }
+    .author-avatar { width: 48px; height: 48px; border-radius: 50%; background: var(--accent); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.1rem; flex-shrink: 0; }
+    .author-name { font-weight: 600; margin-bottom: 4px; }
+    .author-bio { font-size: 0.85rem; color: var(--muted); }
+
+    /* RELATED */
+    .related { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--border); }
+    .related h2 { margin-top: 0; font-size: 1.1rem; margin-bottom: 20px; }
+    .related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .related-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 18px; text-decoration: none; transition: border-color 0.2s; }
+    .related-card:hover { border-color: var(--accent); }
+    .related-card-tag { font-size: 0.75rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+    .related-card-title { font-size: 0.9rem; font-weight: 600; color: var(--text); line-height: 1.4; }
+
+    @media (max-width: 600px) {
+      .stats { grid-template-columns: 1fr 1fr; }
+      .related-grid { grid-template-columns: 1fr; }
+      .cta-box { padding: 24px 20px; }
+      .btn-ghost { margin-left: 0; margin-top: 10px; display: block; }
+    }
+
+    .article-hero-img { margin: 0 0 40px; border-radius: 12px; overflow: hidden; max-height: 420px; }
+    .article-hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PBZM2NG1DH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PBZM2NG1DH');
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="logo"><span class="dot"></span> Leo<span style="color:var(--accent)">.</span></a>
+    <ul class="nav-links">
+      <li><a href="/#services">Dịch vụ</a></li>
+      <li><a href="/#projects">Dự án</a></li>
+      <li><a href="/#stack">Stack</a></li>
+      <li><a href="/#pricing">Báo giá</a></li>
+      <li><a href="/blog.html">Blog</a></li>
+      <li><a href="/#about">Về tôi</a></li>
+      <li><a href="/#contact" class="nav-cta">Liên hệ</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container">
+
+  <div class="hero">
+    <span class="category-tag">AI cho doanh nghiệp nhỏ</span>
+    <h1>Chatbot AI giúp shop bán lẻ tự động chăm sóc khách hàng 24/7 — không cần thuê thêm nhân viên</h1>
+    <div class="hero-meta">
+      <span>📅 27/05/2026</span>
+      <span>⏱ 6 phút đọc</span>
+      <span>✍️ Leo — Leo Studio</span>
+    </div>
+    <div class="hero-lead">
+      Shop của bạn đang mất đơn hàng vì trả lời khách chậm — nhất là ban đêm và cuối tuần? Bài viết này sẽ cho bạn thấy cách chatbot AI có thể thay bạn chốt đơn lúc 2 giờ sáng, tự động báo giá, và không bao giờ bỏ lỡ một tin nhắn nào.
+    </div>
+  </div>
+
+  <div class="article-hero-img">
+    <img src="../images/blog/blog-chatbot.jpg" alt="Chủ shop online dùng chatbot AI chăm sóc khách hàng tự động" />
+  </div>
+  <article>
+
+    <h2>Vấn đề: Bạn đang mất bao nhiêu đơn mỗi tháng?</h2>
+
+    <p>Hỏi thật: lần cuối bạn kiểm tra inbox lúc 11 giờ đêm là khi nào? Có bao nhiêu tin nhắn hỏi giá, hỏi còn hàng không, hỏi ship ra Hà Nội được không — mà bạn sáng hôm sau mới reply, và khách đã mua chỗ khác rồi?</p>
+
+    <p>Đây là thực tế của hầu hết shop online Việt Nam hiện nay. Theo khảo sát nội bộ từ một số shop thời trang mình từng làm việc cùng, <strong>42–60% khách hàng ra quyết định mua trong vòng 30 phút đầu</strong> kể từ lúc họ nhắn tin. Nếu shop không reply trong thời gian đó, họ chuyển sang shop khác — mà không cần báo trước.
+
+    <p>Vậy giải pháp là thuê thêm nhân viên CSKH? Chi phí tối thiểu 5–8 triệu/tháng cho 1 người, chưa kể đào tạo, quản lý, và vẫn có giờ ngủ. Không phải cách tối ưu.</p>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-num">42%</div>
+        <div class="stat-label">Khách quyết định trong 30 phút đầu</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">24/7</div>
+        <div class="stat-label">Chatbot hoạt động không nghỉ</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">80%</div>
+        <div class="stat-label">Câu hỏi thường gặp có thể tự động hóa</div>
+      </div>
+    </div>
+
+    <h2>Chatbot AI là gì — và khác gì chatbot cũ?</h2>
+
+    <p>Nếu bạn đã từng dùng chatbot trả lời tự động trên Fanpage Facebook, bạn biết nó chỉ hiểu đúng từ khóa — khách hỏi "bao nhiêu tiền" nó reply đúng, nhưng hỏi "giá cái váy đen này là?" thì im lặng hoặc sai tét.</p>
+
+    <p>Chatbot AI (dựa trên mô hình ngôn ngữ lớn như GPT hay Gemini) <strong>hiểu ngữ nghĩa, không phải từ khóa</strong>. Nó đọc "cái váy đen kia bao nhiêu vậy shop" và biết khách đang hỏi giá. Nó hiểu câu hỏi viết tắt, tiếng lóng, thậm chí câu không có dấu.</p>
+
+    <div class="highlight orange">
+      <p><strong>Chatbot AI biết làm gì cho shop bán lẻ?</strong><br/>
+      Trả lời câu hỏi về sản phẩm, giá, chính sách đổi trả — Tự báo giá khi khách cung cấp thông tin — Hỏi địa chỉ và xác nhận đơn hàng — Gợi ý sản phẩm phù hợp theo nhu cầu — Chuyển sang người thật khi gặp tình huống phức tạp.</p>
+    </div>
+
+    <h2>Ví dụ thực tế: Shop thời trang hoạt động lúc 2 giờ sáng</h2>
+
+    <p>Hãy hình dung khung cảnh này: Lúc 2:17 sáng, một khách nhắn vào Fanpage shop của bạn:</p>
+
+    <div class="highlight">
+      <p><em>Khách: "shop ơi còn váy đen size M không, mình cần mặc cuối tuần này"</em></p>
+      <p style="margin-top:10px;"><em>Chatbot: "Dạ shop còn váy đen size M ạ! Bạn đang xem mẫu nào vậy — mẫu đầm xòe hay đầm ôm? Shop có 3 mẫu đen đang có hàng size M, giá từ 280.000–450.000đ. Bạn cho mình xem thêm ảnh chi tiết mẫu nào không ạ?"</em></p>
+    </div>
+
+    <p>Khách chọn mẫu, chatbot xác nhận còn hàng, báo giá ship, hỏi địa chỉ, và <strong>ghi nhận đơn vào Google Sheet hoặc hệ thống quản lý</strong> của shop. Sáng ra bạn thức dậy — đơn đã ở đó, chờ bạn xử lý. Không mất một khách nào.</p>
+
+    <h2>Chi phí thực tế: Đắt hay rẻ?</h2>
+
+    <p>Đây là câu hỏi nhiều chủ shop hỏi mình nhất. So sánh thực tế:</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Phương án</th>
+          <th>Chi phí/tháng</th>
+          <th>Phủ 24/7?</th>
+          <th>Xử lý 100 inbox/ngày?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Nhân viên CSKH part-time</td>
+          <td>3–5 triệu</td>
+          <td class="cross">✗ (chỉ giờ hành chính)</td>
+          <td class="check">✓</td>
+        </tr>
+        <tr>
+          <td>Chatbot từ khóa (ManyChat…)</td>
+          <td>500k–1.5 triệu</td>
+          <td class="check">✓</td>
+          <td class="cross">✗ (chỉ câu đơn giản)</td>
+        </tr>
+        <tr>
+          <td><strong>Chatbot AI tùy chỉnh</strong></td>
+          <td><strong>1–2 triệu (sau đầu tư ban đầu)</strong></td>
+          <td class="check">✓</td>
+          <td class="check">✓</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Chi phí ban đầu để xây dựng một chatbot AI tùy chỉnh cho shop (tích hợp thông tin sản phẩm, chính sách riêng, kết nối Fanpage / Zalo) thường rơi vào khoảng <strong>8–15 triệu một lần</strong>, sau đó chi phí vận hành hàng tháng rất thấp (chủ yếu là API call fee). Nếu shop có doanh thu 30–50 triệu/tháng, chỉ cần giữ lại thêm 2–3 đơn/tháng mà trước đây bị mất là đã hòa vốn.</p>
+
+    <h2>Những shop nào phù hợp nhất?</h2>
+
+    <p>Chatbot AI phù hợp nhất cho những shop có:</p>
+
+    <ul>
+      <li><strong>Nhiều câu hỏi lặp đi lặp lại</strong> — giá, size, chính sách đổi trả, thời gian giao hàng</li>
+      <li><strong>Catalog sản phẩm vừa phải</strong> (10–200 SKU) — chatbot có thể học và giải thích từng sản phẩm</li>
+      <li><strong>Bán qua Facebook / Zalo / Website</strong> — đây là các kênh tích hợp được dễ nhất</li>
+      <li><strong>Inbox nhiều giờ cao điểm ngoài giờ làm việc</strong> — tối, cuối tuần, ngày lễ</li>
+    </ul>
+
+    <p>Ngành nào đang dùng nhiều nhất: thời trang, mỹ phẩm, đồ gia dụng, phụ kiện, thực phẩm sạch, shop hoa tươi.</p>
+
+    <h2>Thực tế triển khai: Mất bao lâu?</h2>
+
+    <p>Quy trình mình thường thực hiện cho khách hàng:</p>
+
+    <ol>
+      <li><strong>Ngày 1–2:</strong> Thu thập thông tin — danh sách sản phẩm, chính sách, câu hỏi thường gặp của shop</li>
+      <li><strong>Ngày 3–4:</strong> Xây dựng knowledge base và cấu hình AI model</li>
+      <li><strong>Ngày 5–6:</strong> Tích hợp vào Facebook Messenger / Zalo / Website widget</li>
+      <li><strong>Ngày 7:</strong> Test thực tế, tinh chỉnh câu trả lời, bàn giao và hướng dẫn quản lý</li>
+    </ol>
+
+    <p>Toàn bộ trong 1 tuần. Shop bắt đầu chạy thật từ ngày 8.</p>
+
+    <div class="highlight orange">
+      <p><strong>Lưu ý quan trọng:</strong> Chatbot AI không thay thế hoàn toàn nhân viên — nó xử lý 70–80% câu hỏi thông thường và <em>chuyển tiếp</em> những trường hợp phức tạp (khiếu nại, đổi trả, đơn hàng bị lỗi…) sang người thật. Mục tiêu là giảm tải, không phải loại bỏ con người.</p>
+    </div>
+
+    <h2>Kết luận: Đây có phải lúc để thử?</h2>
+
+    <p>Nếu shop của bạn đang bỏ lỡ đơn vì reply chậm, hoặc bạn đang kiệt sức vì phải trực inbox mỗi ngày, chatbot AI là khoản đầu tư rất xứng đáng xem xét. Chi phí một lần, hiệu quả dài hạn.</p>
+
+    <p>Mình không nói chatbot AI là phép màu. Nhưng với đúng loại shop và đúng cách triển khai, nó <strong>có thể tăng tỷ lệ chốt đơn 20–40%</strong> chỉ nhờ việc không để khách chờ quá 3 giây.</p>
+
+    <div class="cta-box">
+      <h3>Bạn muốn thử chatbot AI cho shop của mình?</h3>
+      <p>Mình sẽ demo thử trực tiếp trên Messenger/Zalo của shop bạn — hoàn toàn miễn phí, không cam kết gì. Nếu bạn thấy phù hợp mới nói chuyện tiếp.</p>
+      <a href="https://zalo.me/0779854336" class="btn btn-primary" target="_blank">💬 Chat Zalo với Leo →</a>
+      <a href="/#contact" class="btn btn-ghost">Để lại email</a>
+    </div>
+
+    <div class="author-card">
+      <div class="author-avatar">L</div>
+      <div>
+        <div class="author-name">Leo — Leo Studio</div>
+        <div class="author-bio">AI-Native Next.js Developer. Chuyên xây web app + chatbot AI cho doanh nghiệp nhỏ và vừa tại Việt Nam. 4 sản phẩm live production, 20+ dự án đã triển khai.</div>
+      </div>
+    </div>
+
+    <div class="related">
+      <h2>Bài viết liên quan</h2>
+      <div class="related-grid">
+        <a href="cach-bao-gia-website-khach-viet.html" class="related-card">
+          <div class="related-card-tag">Kinh nghiệm freelance</div>
+          <div class="related-card-title">Cách tôi báo giá website 15–30 triệu mà khách Việt không mặc cả</div>
+        </a>
+        <a href="#" class="related-card">
+          <div class="related-card-tag">AI cho SMB · Sắp ra mắt</div>
+          <div class="related-card-title">Tự động hóa 3 việc tốn thời gian nhất của chủ shop online</div>
+        </a>
+      </div>
+    </div>
+
+  </article>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div>© 2026 — Leo · AI × Web Studio · Next.js 16 + Gemini</div>
+    <div class="socials">
+      <a href="/#projects">Projects</a>
+      <a href="/#stack">Stack</a>
+      <a href="/#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<a href="https://zalo.me/0779854336" target="_blank" rel="noopener" id="ai-fab" aria-label="Nhắn Zalo cho Leo">
+  <span class="ai-fab-icon">💬</span>
+  <span class="ai-fab-label">Nhắn Zalo</span>
+</a>
+<style>
+  footer { padding: 40px 0; margin-top: 40px; text-align: center; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); }
+  footer .footer-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  footer .socials { display: flex; gap: 14px; }
+  footer .socials a { color: var(--muted); text-decoration: none; }
+  footer .socials a:hover { color: var(--accent); }
+  #ai-fab { position: fixed; bottom: 24px; right: 24px; z-index: 90; display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px 14px 16px; background: linear-gradient(135deg, var(--accent), #ff8c42); color: #0a0a0a; border-radius: 100px; font-weight: 700; font-size: 0.95rem; text-decoration: none; box-shadow: 0 16px 40px -10px var(--accent-glow), 0 0 0 1px rgba(255,255,255,0.08) inset; transition: transform 0.2s, box-shadow 0.2s; }
+  #ai-fab:hover { transform: translateY(-3px); box-shadow: 0 22px 52px -12px var(--accent-glow); }
+  .ai-fab-icon { font-size: 1.3rem; line-height: 1; }
+  @media (max-width: 640px) { #ai-fab { bottom: 16px; right: 16px; padding: 12px 16px; } .ai-fab-label { display: none; } .nav-links { display: none; } }
+</style>
+<script>
+  const navEl = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 60) navEl.style.background = 'rgba(10,10,10,0.92)';
+    else navEl.style.background = 'rgba(10,10,10,0.75)';
+  });
+</script>
+
+</body>
+</html>

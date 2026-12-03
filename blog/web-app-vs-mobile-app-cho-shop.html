@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web app vs Mobile app cho shop online: chọn cái nào? — Leo Studio</title>
+  <meta name="description" content="Web app hay mobile app cho shop nhỏ? Phân tích chi phí 15-50tr, thời gian phát triển, conversion thực tế. Khi nào nên chọn web app, khi nào cần app native." />
+  <meta property="og:title" content="Web app vs Mobile app cho shop online: chọn cái nào?" />
+  <meta property="og:description" content="Web app 15-35tr vs Mobile app 60-200tr — sự khác biệt thực sự. Phân tích chi phí, thời gian, conversion cho shop nhỏ Việt Nam." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://leo-studio.pages.dev/blog/web-app-vs-mobile-app-cho-shop.html" />
+  <meta property="og:image" content="https://leo-studio.pages.dev/images/blog/blog-webapp-vs-mobile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://leo-studio.pages.dev/images/blog/blog-webapp-vs-mobile.jpg" />
+  <meta name="author" content="Leo — Leo Studio" />
+  <link rel="canonical" href="https://leo-studio.pages.dev/blog/web-app-vs-mobile-app-cho-shop.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Web app vs Mobile app cho shop online: chọn cái nào?",
+    "author": { "@type": "Person", "name": "Leo", "url": "https://leo-studio.pages.dev" },
+    "publisher": { "@type": "Organization", "name": "Leo Studio", "url": "https://leo-studio.pages.dev" },
+    "datePublished": "2026-05-29",
+    "description": "Phân tích thực tế web app vs mobile app cho shop nhỏ Việt Nam — chi phí, thời gian, ROI.",
+    "url": "https://leo-studio.pages.dev/blog/web-app-vs-mobile-app-cho-shop.html"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0a0a0a;
+      --bg-soft: #111;
+      --card: #161616;
+      --card-hover: #1c1c1c;
+      --border: #262626;
+      --border-strong: #333;
+      --text: #f5f5f5;
+      --muted: #a1a1a1;
+      --muted-2: #6b6b6b;
+      --accent: #ff6b35;
+      --accent2: #ff8c42;
+      --accent-soft: rgba(255, 107, 53, 0.12);
+      --accent-glow: rgba(255, 107, 53, 0.35);
+    }
+    body { background: var(--bg); color: var(--text); font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.7; font-size: 1rem; }
+    ::selection { background: var(--accent); color: #000; }
+    nav { position: fixed; top: 0; left: 0; right: 0; padding: 14px 0; background: rgba(10, 10, 10, 0.75); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); z-index: 100; }
+    nav .nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.15rem; display: flex; align-items: center; gap: 8px; color: var(--text); text-decoration: none; }
+    .logo .dot { width: 10px; height: 10px; background: var(--accent); border-radius: 50%; box-shadow: 0 0 12px var(--accent-glow); animation: pulse 2.4s infinite; }
+    @keyframes pulse { 50% { opacity: 0.3; transform: scale(0.85); } }
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta { padding: 8px 16px; background: var(--accent); color: #000 !important; border-radius: 6px; font-weight: 600; }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    .hero { padding: 96px 0 40px; border-bottom: 1px solid var(--border); }
+    .category-tag { display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); background: rgba(255,107,53,0.1); border: 1px solid rgba(255,107,53,0.25); padding: 4px 12px; border-radius: 99px; margin-bottom: 20px; }
+    .hero h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; line-height: 1.25; margin-bottom: 16px; }
+    .hero-meta { font-size: 0.85rem; color: var(--muted); display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; }
+    .hero-lead { font-size: 1.1rem; color: #ccc; line-height: 1.7; padding: 20px; background: var(--card); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; }
+    article { padding: 40px 0 64px; }
+    h2 { font-size: 1.4rem; font-weight: 700; margin: 40px 0 16px; color: var(--text); }
+    h3 { font-size: 1.1rem; font-weight: 600; margin: 28px 0 12px; color: var(--accent2); }
+    p { margin-bottom: 18px; color: #ccc; }
+    strong { color: var(--text); }
+    ul, ol { padding-left: 24px; margin-bottom: 18px; color: #ccc; }
+    li { margin-bottom: 8px; line-height: 1.65; }
+    li::marker { color: var(--accent); }
+    .highlight { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 28px 0; }
+    .highlight.orange { border-left: 3px solid var(--accent); }
+    .highlight p { margin-bottom: 0; }
+    .quote-block { border-left: 3px solid var(--border); padding: 4px 20px; margin: 24px 0; }
+    .quote-block p { color: var(--muted); font-style: italic; }
+    .compare-table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 0.92rem; background: var(--card); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+    .compare-table th, .compare-table td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--border); color: #ccc; vertical-align: top; }
+    .compare-table th { background: rgba(255,107,53,0.08); color: var(--accent); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.04em; text-transform: uppercase; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table strong { color: var(--text); }
+    .decision-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0; }
+    .decision-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; }
+    .decision-card.web { border-left: 3px solid var(--accent); }
+    .decision-card.app { border-left: 3px solid var(--accent2); }
+    .decision-card h4 { font-size: 1rem; color: var(--text); margin-bottom: 12px; font-weight: 700; }
+    .decision-card ul { padding-left: 20px; margin-bottom: 0; font-size: 0.9rem; }
+    .decision-card li { margin-bottom: 8px; line-height: 1.5; color: #ccc; }
+    .cta-box { background: linear-gradient(135deg, rgba(255,107,53,0.12), rgba(255,140,66,0.06)); border: 1px solid rgba(255,107,53,0.3); border-radius: 16px; padding: 36px 32px; text-align: center; margin: 48px 0 0; }
+    .cta-box h3 { font-size: 1.3rem; margin-bottom: 10px; color: var(--text); }
+    .cta-box p { color: var(--muted); margin-bottom: 24px; font-size: 0.95rem; }
+    .btn { display: inline-block; padding: 13px 28px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: all 0.2s; }
+    .btn-primary { background: var(--accent); color: #000; }
+    .btn-primary:hover { background: var(--accent2); transform: translateY(-1px); }
+    .btn-ghost { border: 1px solid var(--border); color: var(--text); margin-left: 12px; }
+    .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+    .author-card { display: flex; gap: 16px; align-items: flex-start; padding: 24px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; margin-top: 48px; }
+    .author-avatar { width: 48px; height: 48px; border-radius: 50%; background: var(--accent); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.1rem; flex-shrink: 0; }
+    .author-name { font-weight: 600; margin-bottom: 4px; }
+    .author-bio { font-size: 0.85rem; color: var(--muted); }
+    .related { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--border); }
+    .related h2 { margin-top: 0; font-size: 1.1rem; margin-bottom: 20px; }
+    .related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .related-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 18px; text-decoration: none; transition: border-color 0.2s; }
+    .related-card:hover { border-color: var(--accent); }
+    .related-card-tag { font-size: 0.75rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+    .related-card-title { font-size: 0.9rem; font-weight: 600; color: var(--text); line-height: 1.4; }
+    @media (max-width: 600px) {
+      .related-grid, .decision-grid { grid-template-columns: 1fr; }
+      .cta-box { padding: 24px 20px; }
+      .btn-ghost { margin-left: 0; margin-top: 10px; display: block; }
+      .compare-table { font-size: 0.85rem; }
+      .compare-table th, .compare-table td { padding: 10px 12px; }
+    }
+    footer { padding: 32px 0; border-top: 1px solid var(--border); margin-top: 60px; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; color: var(--muted); flex-wrap: wrap; gap: 16px; }
+    .footer-inner .socials { display: flex; gap: 18px; }
+    .footer-inner .socials a { color: var(--muted); text-decoration: none; }
+    .footer-inner .socials a:hover { color: var(--accent); }
+    #ai-fab { position: fixed; bottom: 24px; right: 24px; background: var(--accent); color: #000; padding: 12px 18px; border-radius: 99px; font-weight: 700; text-decoration: none; box-shadow: 0 6px 24px var(--accent-glow); display: inline-flex; align-items: center; gap: 8px; z-index: 99; transition: transform 0.2s; }
+    #ai-fab:hover { transform: translateY(-2px); }
+  </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PBZM2NG1DH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PBZM2NG1DH');
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="logo"><span class="dot"></span> Leo<span style="color:var(--accent)">.</span></a>
+    <ul class="nav-links">
+      <li><a href="/#services">Dịch vụ</a></li>
+      <li><a href="/#projects">Dự án</a></li>
+      <li><a href="/#stack">Stack</a></li>
+      <li><a href="/#pricing">Báo giá</a></li>
+      <li><a href="/blog.html">Blog</a></li>
+      <li><a href="/#about">Về tôi</a></li>
+      <li><a href="/#contact" class="nav-cta">Liên hệ</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="hero">
+    <span class="category-tag">Tech cho doanh nghiệp nhỏ</span>
+    <h1>Web app vs Mobile app cho shop online: chọn cái nào?</h1>
+    <div class="hero-meta">
+      <span>📅 29/05/2026</span>
+      <span>⏱ 8 phút đọc</span>
+      <span>✍️ Leo — Leo Studio</span>
+    </div>
+    <div class="hero-lead">
+      Chủ shop nhỏ ngân sách 30-50tr thường hỏi: "Em làm web app hay mobile app vậy ạ?" — và đây là câu hỏi quan trọng nhưng đa số bị tư vấn sai. Bài này phân tích thẳng: chi phí thực tế, thời gian phát triển, conversion, và <strong>tiêu chí quyết định</strong> cho shop nhỏ tại Việt Nam.
+    </div>
+  </div>
+
+  <article>
+
+    <h2>Sự thật: 90% shop nhỏ không cần app native</h2>
+
+    <p>Đa số chủ shop nghe sales của agency lớn nói "phải có app riêng mới chuyên nghiệp" — thực ra không đúng. Sự thật là:</p>
+
+    <ul>
+      <li>App native (iOS + Android) tốn <strong>60-200 triệu</strong> để build, 5-12 tháng phát triển</li>
+      <li>Khách shop nhỏ <strong>không tải app</strong> nếu không có lý do mạnh (tích điểm tốt, ưu đãi riêng app, brand mạnh)</li>
+      <li>Tỷ lệ uninstall trong tuần đầu: <strong>70-90%</strong> với app shop nhỏ chưa có brand</li>
+      <li>Phí maintain Apple Developer + Google Play: 99 USD/năm + 25 USD/lifetime</li>
+    </ul>
+
+    <p>Trong khi đó, <strong>web app chạy trên trình duyệt</strong> (PWA) làm được 80% tính năng app native, chi phí 15-35tr, không cần tải, không sợ uninstall.</p>
+
+    <h2>Web app là gì? Khác gì website thường?</h2>
+
+    <p>Đây là điểm gây nhầm lẫn lớn nhất. Cần phân biệt:</p>
+
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Loại</th>
+          <th>Đặc điểm</th>
+          <th>Ví dụ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Website tĩnh</strong></td>
+          <td>Giới thiệu thông tin, không tương tác sâu</td>
+          <td>Landing page sản phẩm, blog</td>
+        </tr>
+        <tr>
+          <td><strong>Web app</strong></td>
+          <td>Có user account, đặt hàng/lịch hẹn, dashboard, real-time. Chạy như app trên trình duyệt</td>
+          <td>Đặt lịch salon, đặt món F&B, quản lý đơn shop</td>
+        </tr>
+        <tr>
+          <td><strong>Mobile app native</strong></td>
+          <td>Tải từ App Store/Play Store, dùng offline, push notification, camera, GPS</td>
+          <td>Grab, Shopee, Tiki, Sendo</td>
+        </tr>
+        <tr>
+          <td><strong>PWA (Progressive Web App)</strong></td>
+          <td>Web app + có thể "add to home screen" như app, push notification cơ bản</td>
+          <td>Twitter mobile, Pinterest mobile</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>So sánh chi phí + thời gian thực tế (VN 2026)</h2>
+
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Tiêu chí</th>
+          <th>Web app + PWA</th>
+          <th>Mobile app native</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Chi phí build</strong></td>
+          <td>15-35 triệu</td>
+          <td>60-200 triệu (iOS + Android)</td>
+        </tr>
+        <tr>
+          <td><strong>Thời gian</strong></td>
+          <td>2-4 tuần</td>
+          <td>5-12 tháng</td>
+        </tr>
+        <tr>
+          <td><strong>Maintain hàng tháng</strong></td>
+          <td>500k-2tr</td>
+          <td>5-15tr (cần dev iOS + Android)</td>
+        </tr>
+        <tr>
+          <td><strong>Cập nhật tính năng</strong></td>
+          <td>Deploy 1 lần là xong</td>
+          <td>Push lên 2 store, đợi 1-3 ngày approve</td>
+        </tr>
+        <tr>
+          <td><strong>Khách dùng</strong></td>
+          <td>Vào link, không cần tải</td>
+          <td>Phải tải app, đăng nhập, cho phép quyền</td>
+        </tr>
+        <tr>
+          <td><strong>Push notification</strong></td>
+          <td>Có (PWA) — hoạt động ổn 90% case</td>
+          <td>Có — đầy đủ và ổn định nhất</td>
+        </tr>
+        <tr>
+          <td><strong>Hoạt động offline</strong></td>
+          <td>Cơ bản (cache)</td>
+          <td>Đầy đủ</td>
+        </tr>
+        <tr>
+          <td><strong>SEO trên Google</strong></td>
+          <td>Có — index tự nhiên</td>
+          <td>Không — app không lên Google</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Tiêu chí quyết định cho shop nhỏ</h2>
+
+    <div class="decision-grid">
+      <div class="decision-card web">
+        <h4>Chọn Web app khi:</h4>
+        <ul>
+          <li>Ngân sách dưới 50 triệu</li>
+          <li>Shop chưa có thương hiệu mạnh</li>
+          <li>Cần SEO Google để có khách mới</li>
+          <li>Khách chủ yếu đến từ link Facebook/Zalo/Google</li>
+          <li>Sản phẩm/dịch vụ không cần dùng hàng ngày</li>
+          <li>Cần go-live nhanh (1-4 tuần)</li>
+          <li>Chưa có nhân sự kỹ thuật riêng</li>
+        </ul>
+      </div>
+      <div class="decision-card app">
+        <h4>Chọn Mobile app khi:</h4>
+        <ul>
+          <li>Ngân sách trên 60 triệu</li>
+          <li>Brand đã mạnh, có loyal customer base</li>
+          <li>Khách dùng hàng ngày/hàng tuần</li>
+          <li>Cần feature đặc biệt: GPS chính xác, AR, scan barcode liên tục</li>
+          <li>Push notification là core (giao đồ ăn, ride-hailing)</li>
+          <li>Có team dev iOS + Android riêng</li>
+          <li>Doanh thu > 500tr/tháng — đủ trang trải</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>3 case thực tế</h2>
+
+    <h3>Case #1: Salon tóc — Web app PWA đủ</h3>
+    <p>Salon ở Q.7, 200 khách/tháng. Cần đặt lịch online + lịch sử dịch vụ. Build web app PWA 18 triệu, khách "add to home screen" để truy cập nhanh. Sau 6 tháng: 80% khách dùng lại. <strong>Không cần app native.</strong></p>
+
+    <h3>Case #2: Quán cafe chuỗi 5 chi nhánh — Web app + PWA đủ</h3>
+    <p>Cần menu online, đặt mang về, tích điểm. Build web app 28 triệu. PWA push notification thông báo khuyến mãi. <strong>Chỉ cân nhắc app native khi mở rộng > 20 chi nhánh hoặc tham gia ecosystem GrabFood/ShopeeFood.</strong></p>
+
+    <h3>Case #3: Shop bán phụ kiện thể thao — Cần app native</h3>
+    <p>Shop có 50K followers, doanh thu 800tr/tháng, brand mạnh, khách quay lại 3-4 lần/tháng. Lúc này app native (80-120tr) hợp lý vì tích điểm tốt + push noti hiệu quả + khách đã loyal. <strong>Đây là lúc app có ROI thật.</strong></p>
+
+    <h2>Sai lầm phổ biến khi quyết định</h2>
+
+    <h3>Sai #1: "Đối thủ có app nên mình cũng phải có"</h3>
+    <p>Đối thủ build app vì họ ngân sách lớn hoặc có brand. Bạn copy mà chưa có cùng tài nguyên = phí tiền. Tập trung làm web app tốt trước, app sau khi đã có doanh thu ổn định.</p>
+
+    <h3>Sai #2: "App chuyên nghiệp hơn website"</h3>
+    <p>Sai về định nghĩa. Web app hiện đại (built bằng Next.js, React) có UI bằng hoặc đẹp hơn app native, animation mượt, responsive tốt. Khách bình thường không phân biệt được — họ chỉ quan tâm tốc độ và dễ dùng.</p>
+
+    <h3>Sai #3: "App giúp tăng conversion vì khách dễ truy cập hơn"</h3>
+    <p>Chỉ đúng nếu khách đã cài app rồi. Vấn đề là: <strong>chỉ 10-20% khách tải app shop nhỏ</strong>, còn lại click link Facebook/Zalo và mở web. Web app phục vụ 100% khách, app phục vụ tối đa 20%.</p>
+
+    <div class="highlight orange">
+      <p><strong>Tóm lại:</strong> Với shop nhỏ ngân sách dưới 50tr — chọn web app + PWA. Nó làm 80% việc của app, chi phí 1/4, thời gian 1/5. Khi shop đã có brand mạnh + doanh thu > 500tr/tháng + khách dùng hàng ngày — lúc đó nâng cấp lên app native có ROI.</p>
+    </div>
+
+    <h2>Web app có thể nâng cấp thành app native sau này không?</h2>
+
+    <p>Có. Nếu code web app bằng stack hiện đại (React, Next.js) thì có thể chuyển sang React Native — share 70-80% code logic, chỉ rewrite UI layer. Tiết kiệm 50-60% chi phí so với build app từ đầu.</p>
+
+    <p>Đây là path đúng cho startup: <strong>web app trước → có data + có khách → mới build app native khi cần</strong>. Không ngược lại.</p>
+
+    <div class="cta-box">
+      <h3>Cần tư vấn web app cho shop của anh/chị?</h3>
+      <p>Mình build web app PWA cho shop nhỏ và vừa, giá 15-35tr trọn gói, 2-4 tuần go-live. Có demo thật theo ngành (salon, F&B, SaaS) để anh/chị xem trước. Inbox Zalo để mình tư vấn miễn phí phù hợp với shop.</p>
+      <a href="https://zalo.me/0779854336" class="btn btn-primary" target="_blank">💬 Nhắn Zalo với Leo →</a>
+      <a href="/#contact" class="btn btn-ghost">Gửi email</a>
+    </div>
+
+    <div class="author-card">
+      <div class="author-avatar">L</div>
+      <div>
+        <div class="author-name">Leo — Leo Studio</div>
+        <div class="author-bio">AI-Native Next.js Developer. Chuyên xây web app + chatbot AI cho doanh nghiệp vừa và nhỏ tại Việt Nam. 4 sản phẩm live production, 20+ dự án đã triển khai.</div>
+      </div>
+    </div>
+
+    <div class="related">
+      <h2>Bài viết liên quan</h2>
+      <div class="related-grid">
+        <a href="nextjs-vs-wordpress-cho-khach-viet.html" class="related-card">
+          <div class="related-card-tag">Tech cho SMB</div>
+          <div class="related-card-title">Next.js hay WordPress? Phân tích thật cho khách Việt</div>
+        </a>
+        <a href="cach-bao-gia-website-khach-viet.html" class="related-card">
+          <div class="related-card-tag">Kinh nghiệm freelance</div>
+          <div class="related-card-title">Cách báo giá website 15–30tr mà khách Việt không mặc cả</div>
+        </a>
+      </div>
+    </div>
+
+  </article>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div>© 2026 — Leo · AI × Web Studio · Next.js 16 + Gemini</div>
+    <div class="socials">
+      <a href="/#projects">Projects</a>
+      <a href="/#stack">Stack</a>
+      <a href="/#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<a href="https://zalo.me/0779854336" target="_blank" rel="noopener" id="ai-fab" aria-label="Nhắn Zalo cho Leo">
+  <span class="ai-fab-icon">💬</span>
+  <span class="ai-fab-label">Nhắn Zalo</span>
+</a>
+
+</body>
+</html>

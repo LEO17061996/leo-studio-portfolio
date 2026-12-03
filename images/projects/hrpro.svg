@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="hrbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0F172A"/>
+      <stop offset="100%" style="stop-color:#1E293B"/>
+    </linearGradient>
+    <linearGradient id="hrcard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(16,185,129,0.12)"/>
+      <stop offset="100%" style="stop-color:rgba(16,185,129,0.04)"/>
+    </linearGradient>
+    <linearGradient id="hrbar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#34D399"/>
+      <stop offset="100%" style="stop-color:#059669"/>
+    </linearGradient>
+    <filter id="hrblur"><feGaussianBlur stdDeviation="35"/></filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#hrbg)"/>
+
+  <!-- Grid pattern -->
+  <pattern id="hrgrid" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(16,185,129,0.05)" stroke-width="0.5"/>
+  </pattern>
+  <rect width="800" height="500" fill="url(#hrgrid)"/>
+
+  <!-- Glow -->
+  <ellipse cx="650" cy="200" rx="200" ry="160" fill="rgba(16,185,129,0.08)" filter="url(#hrblur)"/>
+
+  <!-- Status bar -->
+  <rect x="0" y="0" width="800" height="46" fill="rgba(0,0,0,0.4)"/>
+  <circle cx="26" cy="23" r="5" fill="#EF4444"/>
+  <circle cx="44" cy="23" r="5" fill="#F59E0B"/>
+  <circle cx="62" cy="23" r="5" fill="#10B981"/>
+  <text x="400" y="27" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.35)" text-anchor="middle">hrpro-demo.vercel.app/dashboard</text>
+
+  <!-- Sidebar -->
+  <rect x="0" y="46" width="148" height="454" fill="rgba(15,23,42,0.95)" stroke="rgba(16,185,129,0.12)" stroke-width="1"/>
+  <!-- Logo area -->
+  <rect x="16" y="62" width="30" height="30" rx="8" fill="#059669"/>
+  <text x="31" y="82" font-family="Arial" font-size="11" font-weight="bold" fill="white" text-anchor="middle">HR</text>
+  <text x="54" y="82" font-family="Arial" font-size="13" font-weight="bold" fill="white">HRPro</text>
+  <!-- Nav items -->
+  <rect x="10" y="108" width="128" height="30" rx="7" fill="rgba(5,150,105,0.2)" stroke="rgba(16,185,129,0.3)" stroke-width="1"/>
+  <text x="24" y="127" font-family="Arial" font-size="11" fill="#34D399">▤  Tổng quan</text>
+  <text x="24" y="160" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">👤  Nhân viên</text>
+  <text x="24" y="190" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">📅  Chấm công</text>
+  <text x="24" y="220" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">🏖  Nghỉ phép</text>
+  <text x="24" y="250" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">💰  Bảng lương</text>
+  <text x="24" y="280" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)">⚙  Cài đặt</text>
+  <!-- User avatar -->
+  <circle cx="30" cy="460" r="14" fill="rgba(5,150,105,0.3)" stroke="#059669" stroke-width="1.5"/>
+  <text x="30" y="465" font-family="Arial" font-size="11" fill="#34D399" text-anchor="middle">NL</text>
+  <text x="52" y="456" font-family="Arial" font-size="10" fill="white">Nguyễn Linh</text>
+  <text x="52" y="469" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.35)">HR Manager</text>
+
+  <!-- KPI Cards -->
+  <rect x="162" y="58" width="120" height="74" rx="9" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="176" y="80" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.45)">TỔNG NHÂN VIÊN</text>
+  <text x="176" y="106" font-family="Arial" font-size="24" font-weight="800" fill="#34D399">248</text>
+  <text x="232" y="124" font-family="Arial" font-size="8" fill="#34D399">+12 tháng này</text>
+
+  <rect x="294" y="58" width="120" height="74" rx="9" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="308" y="80" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.45)">CÓ MẶT HÔM NAY</text>
+  <text x="308" y="106" font-family="Arial" font-size="24" font-weight="800" fill="#60A5FA">221</text>
+  <text x="364" y="124" font-family="Arial" font-size="8" fill="#60A5FA">89.1%</text>
+
+  <rect x="426" y="58" width="120" height="74" rx="9" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="440" y="80" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.45)">ĐANG NGHỈ PHÉP</text>
+  <text x="440" y="106" font-family="Arial" font-size="24" font-weight="800" fill="#F59E0B">14</text>
+  <text x="496" y="124" font-family="Arial" font-size="8" fill="#F59E0B">5 chờ duyệt</text>
+
+  <rect x="558" y="58" width="120" height="74" rx="9" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="572" y="80" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.45)">QUỸ LƯƠNG/THÁNG</text>
+  <text x="572" y="106" font-family="Arial" font-size="24" font-weight="800" fill="#A78BFA">2.4B</text>
+  <text x="628" y="124" font-family="Arial" font-size="8" fill="#A78BFA">+3.2% so tháng trước</text>
+
+  <!-- Attendance chart (left) -->
+  <rect x="162" y="146" width="290" height="170" rx="9" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <text x="178" y="170" font-family="Arial" font-size="11" font-weight="bold" fill="white">Chấm công tuần này</text>
+  <!-- Attendance grid header -->
+  <text x="178" y="194" font-family="Arial" font-size="8.5" fill="rgba(255,255,255,0.35)">Nhân viên</text>
+  <text x="270" y="194" font-family="Arial" font-size="8.5" fill="rgba(255,255,255,0.35)">T2</text>
+  <text x="295" y="194" font-family="Arial" font-size="8.5" fill="rgba(255,255,255,0.35)">T3</text>
+  <text x="320" y="194" font-family="Arial" font-size="8.5" fill="rgba(255,255,255,0.35)">T4</text>
+  <text x="345" y="194" font-family="Arial" font-size="8.5" fill="rgba(255,255,255,0.35)">T5</text>
+  <text x="370" y="194" font-family="Arial" font-size="8.5" fill="rgba(255,255,255,0.35)">T6</text>
+  <!-- Row 1 -->
+  <text x="178" y="214" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.7)">Nguyễn Văn A</text>
+  <rect x="264" y="203" width="18" height="14" rx="3" fill="rgba(5,150,105,0.4)"/><text x="273" y="214" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">P</text>
+  <rect x="289" y="203" width="18" height="14" rx="3" fill="rgba(5,150,105,0.4)"/><text x="298" y="214" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">P</text>
+  <rect x="314" y="203" width="18" height="14" rx="3" fill="rgba(5,150,105,0.4)"/><text x="323" y="214" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">P</text>
+  <rect x="339" y="203" width="18" height="14" rx="3" fill="rgba(245,158,11,0.3)"/><text x="348" y="214" font-family="Arial" font-size="8" fill="#F59E0B" text-anchor="middle">L</text>
+  <rect x="364" y="203" width="18" height="14" rx="3" fill="rgba(5,150,105,0.4)"/><text x="373" y="214" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">P</text>
+  <!-- Row 2 -->
+  <text x="178" y="234" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.7)">Trần Thị B</text>
+  <rect x="264" y="223" width="18" height="14" rx="3" fill="rgba(5,150,105,0.4)"/><text x="273" y="234" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">P</text>
+  <rect x="289" y="223" width="18" height="14" rx="3" fill="rgba(239,68,68,0.3)"/><text x="298" y="234" font-family="Arial" font-size="8" fill="#F87171" text-anchor="middle">A</text>
+  <rect x="314" y="223" width="18" height="14" rx="3" fill="rgba(5,150,105,0.4)"/><text x="323" y="234" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">P</text>
+  <rect x="339" y="223" width="18" height="14" rx="3" fill="rgba(5,150,105,0.4)"/><text x="348" y="234" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">P</text>
+  <rect x="364" y="223" width="18" height="14" rx="3" fill="rgba(5,150,105,0.4)"/><text x="373" y="234" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">P</text>
+  <!-- Row 3 -->
+  <text x="178" y="254" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.7)">Lê Hoàng C</text>
+  <rect x="264" y="243" width="18" height="14" rx="3" fill="rgba(5,150,105,0.4)"/><text x="273" y="254" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">P</text>
+  <rect x="289" y="243" width="18" height="14" rx="3" fill="rgba(5,150,105,0.4)"/><text x="298" y="254" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">P</text>
+  <rect x="314" y="243" width="18" height="14" rx="3" fill="rgba(245,158,11,0.3)"/><text x="323" y="254" font-family="Arial" font-size="8" fill="#F59E0B" text-anchor="middle">L</text>
+  <rect x="339" y="243" width="18" height="14" rx="3" fill="rgba(5,150,105,0.4)"/><text x="348" y="254" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">P</text>
+  <rect x="364" y="243" width="18" height="14" rx="3" fill="rgba(5,150,105,0.4)"/><text x="373" y="254" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">P</text>
+  <!-- Row 4 -->
+  <text x="178" y="274" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.7)">Phạm Minh D</text>
+  <rect x="264" y="263" width="18" height="14" rx="3" fill="rgba(239,68,68,0.3)"/><text x="273" y="274" font-family="Arial" font-size="8" fill="#F87171" text-anchor="middle">A</text>
+  <rect x="289" y="263" width="18" height="14" rx="3" fill="rgba(5,150,105,0.4)"/><text x="298" y="274" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">P</text>
+  <rect x="314" y="263" width="18" height="14" rx="3" fill="rgba(5,150,105,0.4)"/><text x="323" y="274" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">P</text>
+  <rect x="339" y="263" width="18" height="14" rx="3" fill="rgba(5,150,105,0.4)"/><text x="348" y="274" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">P</text>
+  <rect x="364" y="263" width="18" height="14" rx="3" fill="rgba(5,150,105,0.4)"/><text x="373" y="274" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">P</text>
+  <!-- Legend -->
+  <rect x="178" y="298" width="10" height="8" rx="2" fill="rgba(5,150,105,0.4)"/>
+  <text x="192" y="306" font-family="Arial" font-size="8" fill="rgba(255,255,255,0.4)">Có mặt</text>
+  <rect x="234" y="298" width="10" height="8" rx="2" fill="rgba(239,68,68,0.3)"/>
+  <text x="248" y="306" font-family="Arial" font-size="8" fill="rgba(255,255,255,0.4)">Vắng</text>
+  <rect x="282" y="298" width="10" height="8" rx="2" fill="rgba(245,158,11,0.3)"/>
+  <text x="296" y="306" font-family="Arial" font-size="8" fill="rgba(255,255,255,0.4)">Đi muộn</text>
+
+  <!-- Payroll panel (right) -->
+  <rect x="464" y="146" width="214" height="170" rx="9" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <text x="480" y="170" font-family="Arial" font-size="11" font-weight="bold" fill="white">Bảng lương tháng 5</text>
+  <!-- Payroll bars -->
+  <text x="480" y="196" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.4)">Kinh doanh</text>
+  <rect x="480" y="200" width="148" height="10" rx="2" fill="rgba(255,255,255,0.07)"/>
+  <rect x="480" y="200" width="120" height="10" rx="2" fill="url(#hrbar)" opacity="0.8"/>
+  <text x="634" y="210" font-family="Arial" font-size="8" fill="rgba(255,255,255,0.5)">810M</text>
+
+  <text x="480" y="226" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.4)">Kỹ thuật</text>
+  <rect x="480" y="230" width="148" height="10" rx="2" fill="rgba(255,255,255,0.07)"/>
+  <rect x="480" y="230" width="98" height="10" rx="2" fill="url(#hrbar)" opacity="0.7"/>
+  <text x="634" y="240" font-family="Arial" font-size="8" fill="rgba(255,255,255,0.5)">660M</text>
+
+  <text x="480" y="256" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.4)">Marketing</text>
+  <rect x="480" y="260" width="148" height="10" rx="2" fill="rgba(255,255,255,0.07)"/>
+  <rect x="480" y="260" width="72" height="10" rx="2" fill="url(#hrbar)" opacity="0.6"/>
+  <text x="634" y="270" font-family="Arial" font-size="8" fill="rgba(255,255,255,0.5)">485M</text>
+
+  <text x="480" y="286" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.4)">Hành chính</text>
+  <rect x="480" y="290" width="148" height="10" rx="2" fill="rgba(255,255,255,0.07)"/>
+  <rect x="480" y="290" width="52" height="10" rx="2" fill="url(#hrbar)" opacity="0.5"/>
+  <text x="634" y="300" font-family="Arial" font-size="8" fill="rgba(255,255,255,0.5)">350M</text>
+
+  <!-- Total -->
+  <line x1="480" y1="306" x2="672" y2="306" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="480" y="320" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.5)">Tổng chi:</text>
+  <text x="640" y="320" font-family="Arial" font-size="11" font-weight="bold" fill="#34D399" text-anchor="end">2.305M</text>
+
+  <!-- Leave requests panel -->
+  <rect x="162" y="328" width="516" height="118" rx="9" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <text x="178" y="350" font-family="Arial" font-size="11" font-weight="bold" fill="white">Đơn nghỉ phép chờ duyệt</text>
+  <!-- Request rows -->
+  <text x="178" y="373" font-family="Arial" font-size="9.5" fill="white">Nguyễn Thu Hà</text>
+  <text x="310" y="373" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.5)">26/05 – 28/05/2026 (3 ngày)</text>
+  <text x="530" y="373" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.5)">Nghỉ phép năm</text>
+  <rect x="630" y="362" width="38" height="15" rx="7" fill="rgba(5,150,105,0.25)"/>
+  <text x="649" y="373" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">Duyệt</text>
+
+  <text x="178" y="398" font-family="Arial" font-size="9.5" fill="white">Trần Minh Khoa</text>
+  <text x="310" y="398" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.5)">27/05/2026 (1 ngày)</text>
+  <text x="530" y="398" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.5)">Việc cá nhân</text>
+  <rect x="630" y="387" width="38" height="15" rx="7" fill="rgba(5,150,105,0.25)"/>
+  <text x="649" y="398" font-family="Arial" font-size="8" fill="#34D399" text-anchor="middle">Duyệt</text>
+
+  <text x="178" y="423" font-family="Arial" font-size="9.5" fill="white">Phạm Lan Anh</text>
+  <text x="310" y="423" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.5)">30/05 – 02/06/2026 (4 ngày)</text>
+  <text x="530" y="423" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.5)">Nghỉ phép năm</text>
+  <rect x="630" y="412" width="38" height="15" rx="7" fill="rgba(239,68,68,0.2)"/>
+  <text x="649" y="423" font-family="Arial" font-size="8" fill="#F87171" text-anchor="middle">Từ chối</text>
+</svg>

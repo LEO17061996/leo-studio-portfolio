@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Next.js hay WordPress? Phân tích thật cho chủ doanh nghiệp Việt Nam — Leo Studio</title>
+  <meta name="description" content="Không phải 'cái nào tốt hơn' — mà là cái nào phù hợp với TẦM NHÌN và NGÂN SÁCH của bạn. Phân tích thực tế từ 20+ dự án đã triển khai." />
+  <meta property="og:title" content="Next.js hay WordPress? Phân tích thật cho chủ doanh nghiệp Việt Nam" />
+  <meta property="og:description" content="Không phải 'cái nào tốt hơn' — mà là cái nào phù hợp với tầm nhìn và ngân sách của bạn. Phân tích thực tế từ 20+ dự án đã triển khai." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://leo-studio.pages.dev/blog/nextjs-vs-wordpress-cho-khach-viet.html" />
+  <meta property="og:image" content="https://leo-studio.pages.dev/images/blog/blog-nextjs-wp.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://leo-studio.pages.dev/images/blog/blog-nextjs-wp.jpg" />
+  <meta name="author" content="Leo — Leo Studio" />
+  <link rel="canonical" href="https://leo-studio.pages.dev/blog/nextjs-vs-wordpress-cho-khach-viet.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Next.js hay WordPress? Phân tích thật cho chủ doanh nghiệp Việt Nam",
+    "author": { "@type": "Person", "name": "Leo", "url": "https://leo-studio.pages.dev" },
+    "publisher": { "@type": "Organization", "name": "Leo Studio", "url": "https://leo-studio.pages.dev" },
+    "datePublished": "2026-05-27",
+    "description": "Không phải 'cái nào tốt hơn' — mà là cái nào phù hợp với tầm nhìn và ngân sách của bạn. Phân tích thực tế từ 20+ dự án đã triển khai.",
+    "url": "https://leo-studio.pages.dev/blog/nextjs-vs-wordpress-cho-khach-viet.html"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0a0a0a;
+      --bg-soft: #111;
+      --card: #161616;
+      --card-hover: #1c1c1c;
+      --border: #262626;
+      --border-strong: #333;
+      --text: #f5f5f5;
+      --muted: #a1a1a1;
+      --muted-2: #6b6b6b;
+      --accent: #ff6b35;
+      --accent2: #ff8c42;
+      --accent-soft: rgba(255, 107, 53, 0.12);
+      --accent-glow: rgba(255, 107, 53, 0.35);
+    }
+    body { background: var(--bg); color: var(--text); font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.7; font-size: 1rem; }
+    ::selection { background: var(--accent); color: #000; }
+    nav {
+      position: fixed; top: 0; left: 0; right: 0;
+      padding: 14px 0;
+      background: rgba(10, 10, 10, 0.75);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      z-index: 100;
+    }
+    nav .nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.15rem; display: flex; align-items: center; gap: 8px; color: var(--text); text-decoration: none; }
+    .logo .dot { width: 10px; height: 10px; background: var(--accent); border-radius: 50%; box-shadow: 0 0 12px var(--accent-glow); animation: pulse 2.4s infinite; }
+    @keyframes pulse { 50% { opacity: 0.3; transform: scale(0.85); } }
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta { padding: 8px 16px; background: var(--accent); color: #000 !important; border-radius: 6px; font-weight: 600; }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    .hero { padding: 96px 0 40px; border-bottom: 1px solid var(--border); }
+    .category-tag { display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); background: rgba(255,107,53,0.1); border: 1px solid rgba(255,107,53,0.25); padding: 4px 12px; border-radius: 99px; margin-bottom: 20px; }
+    .hero h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; line-height: 1.25; margin-bottom: 16px; }
+    .hero-meta { font-size: 0.85rem; color: var(--muted); display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; }
+    .hero-lead { font-size: 1.05rem; color: #ccc; padding: 20px; background: var(--card); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; }
+    article { padding: 40px 0 64px; }
+    h2 { font-size: 1.4rem; font-weight: 700; margin: 40px 0 16px; color: var(--text); }
+    h3 { font-size: 1.1rem; font-weight: 600; margin: 28px 0 12px; color: var(--accent2); }
+    p { margin-bottom: 18px; color: #ccc; }
+    strong { color: var(--text); }
+    ul, ol { padding-left: 24px; margin-bottom: 18px; color: #ccc; }
+    li { margin-bottom: 8px; line-height: 1.65; }
+    li::marker { color: var(--accent); }
+    .highlight { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 28px 0; }
+    .highlight.orange { border-left: 3px solid var(--accent); }
+    .highlight p { margin-bottom: 0; }
+    table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 0.9rem; }
+    th { background: var(--card); color: var(--text); padding: 12px 16px; text-align: left; border-bottom: 2px solid var(--accent); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    td { padding: 12px 16px; border-bottom: 1px solid var(--border); color: #ccc; }
+    tr:last-child td { border-bottom: none; }
+    .check { color: #10b981; font-weight: 700; }
+    .cross { color: #ef4444; }
+    .cta-box { background: linear-gradient(135deg, rgba(255,107,53,0.12), rgba(255,140,66,0.06)); border: 1px solid rgba(255,107,53,0.3); border-radius: 16px; padding: 36px 32px; text-align: center; margin: 48px 0 0; }
+    .cta-box h3 { font-size: 1.3rem; margin-bottom: 10px; color: var(--text); }
+    .cta-box p { color: var(--muted); margin-bottom: 24px; font-size: 0.95rem; }
+    .btn { display: inline-block; padding: 13px 28px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: all 0.2s; }
+    .btn-primary { background: var(--accent); color: #000; }
+    .btn-ghost { border: 1px solid var(--border); color: var(--text); margin-left: 12px; }
+    .author-card { display: flex; gap: 16px; align-items: flex-start; padding: 24px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; margin-top: 48px; }
+    .author-avatar { width: 48px; height: 48px; border-radius: 50%; background: var(--accent); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.1rem; flex-shrink: 0; }
+    .author-name { font-weight: 600; margin-bottom: 4px; }
+    .author-bio { font-size: 0.85rem; color: var(--muted); }
+    .related { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--border); }
+    .related h2 { margin-top: 0; font-size: 1.1rem; margin-bottom: 20px; }
+    .related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .related-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 18px; text-decoration: none; transition: border-color 0.2s; display: block; }
+    .related-card:hover { border-color: var(--accent); }
+    .related-card-tag { font-size: 0.75rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+    .related-card-title { font-size: 0.9rem; font-weight: 600; color: var(--text); line-height: 1.4; }
+    @media (max-width: 600px) { .related-grid { grid-template-columns: 1fr; } .cta-box { padding: 24px 20px; } .btn-ghost { margin-left: 0; margin-top: 10px; display: block; } }
+
+    .article-hero-img { margin: 0 0 40px; border-radius: 12px; overflow: hidden; max-height: 420px; }
+    .article-hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PBZM2NG1DH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PBZM2NG1DH');
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="logo"><span class="dot"></span> Leo<span style="color:var(--accent)">.</span></a>
+    <ul class="nav-links">
+      <li><a href="/#services">Dịch vụ</a></li>
+      <li><a href="/#projects">Dự án</a></li>
+      <li><a href="/#stack">Stack</a></li>
+      <li><a href="/#pricing">Báo giá</a></li>
+      <li><a href="/blog.html">Blog</a></li>
+      <li><a href="/#about">Về tôi</a></li>
+      <li><a href="/#contact" class="nav-cta">Liên hệ</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="hero">
+    <span class="category-tag">Kinh nghiệm freelance</span>
+    <h1>Next.js hay WordPress? Phân tích thật cho chủ doanh nghiệp Việt Nam</h1>
+    <div class="hero-meta">
+      <span>27/05/2026</span>
+      <span>8 phút đọc</span>
+      <span>Leo — Leo Studio</span>
+    </div>
+    <div class="hero-lead">
+      Câu hỏi "Next.js hay WordPress tốt hơn?" là câu hỏi sai. Câu đúng là: "Cái nào phù hợp với nhu cầu và ngân sách của tôi hơn?" — và câu trả lời phụ thuộc vào chính xác thứ bạn đang xây dựng.
+    </div>
+  </div>
+
+  <div class="article-hero-img">
+    <img src="../images/blog/blog-nextjs-wp.jpg" alt="Lập trình viên so sánh hai framework website tại môi trường làm việc tối" />
+  </div>
+  <article>
+    <h2>Vì sao câu hỏi "cái nào tốt hơn" không có ý nghĩa</h2>
+    <p>WordPress đang chạy khoảng 43% số website trên toàn thế giới. Next.js đang được dùng bởi các công ty như Netflix, TikTok, GitHub. Cả hai đều "tốt" — câu hỏi là tốt cho bài toán nào.</p>
+    <p>Sau 20+ dự án triển khai cho khách hàng từ tiệm tóc, trung tâm đào tạo, công ty thương mại, đến startup SaaS — tôi không bao giờ bắt đầu bằng câu "nên dùng công nghệ gì". Tôi luôn bắt đầu bằng: <strong>"Bạn cần giải quyết vấn đề gì, trong bao lâu, với bao nhiêu tiền?"</strong></p>
+
+    <h2>Khi nào WordPress là lựa chọn đúng</h2>
+    <p>WordPress phù hợp khi bạn thuộc một trong các trường hợp này:</p>
+    <ul>
+      <li><strong>Budget nhỏ (3–8 triệu)</strong> — WordPress có hàng nghìn theme và plugin miễn phí, thời gian setup ngắn hơn, chi phí nhân công ít hơn.</li>
+      <li><strong>Bạn muốn tự cập nhật nội dung</strong> — WordPress có giao diện quản trị quen thuộc, không cần hiểu kỹ thuật để thêm bài viết, thay ảnh, cập nhật giá.</li>
+      <li><strong>Chỉ cần landing page giới thiệu đơn giản</strong> — trang giới thiệu dịch vụ, trang công ty, blog tin tức. Không cần logic phức tạp, không cần real-time data.</li>
+      <li><strong>Timeline gấp</strong> — với WordPress, một site cơ bản có thể ra trong 3–5 ngày. Next.js build custom mất 2–4 tuần tùy tính năng.</li>
+    </ul>
+
+    <div class="highlight orange">
+      <p><strong>Ví dụ thực tế:</strong> Một trung tâm dạy tiếng Anh nhỏ cần website giới thiệu lớp học, lịch học, form đăng ký đơn giản. Budget 5 triệu. WordPress với theme Astra + Elementor là giải pháp hoàn hảo — ra được trong 1 tuần, khách tự cập nhật được, không cần bảo trì liên tục.</p>
+    </div>
+
+    <h2>Khi nào Next.js là lựa chọn đúng</h2>
+    <p>Next.js (hoặc React nói chung) phù hợp khi:</p>
+    <ul>
+      <li><strong>Cần tốc độ tải trang cao + SEO tốt theo chuẩn kỹ thuật</strong> — Next.js tạo ra HTML tĩnh hoặc server-render, điểm PageSpeed thường 90+, WordPress với nhiều plugin thường 50–70.</li>
+      <li><strong>Có tính năng phức tạp</strong> — hệ thống đặt lịch, dashboard quản lý, tích hợp API bên thứ ba, real-time notification, thanh toán online. Làm những thứ này trên WordPress phải dùng plugin chồng plugin, dễ conflict và bảo trì rất đau đầu.</li>
+      <li><strong>Xây dựng sản phẩm lâu dài để scale</strong> — nếu bạn đang xây một nền tảng, không chỉ một trang web, Next.js cho phép kiểm soát hoàn toàn logic và dễ dàng mở rộng tính năng.</li>
+      <li><strong>Bảo mật quan trọng</strong> — WordPress là nền tảng phổ biến nhất thế giới nên cũng là mục tiêu tấn công nhiều nhất. Next.js custom không có attack surface rộng như vậy.</li>
+    </ul>
+
+    <h2>So sánh thực tế 5 tiêu chí</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Tiêu chí</th>
+          <th>WordPress</th>
+          <th>Next.js</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Tốc độ tải trang</td>
+          <td>Trung bình (phụ thuộc plugin)</td>
+          <td><span class="check">Nhanh</span> (build tĩnh hoặc SSR tối ưu)</td>
+        </tr>
+        <tr>
+          <td>SEO</td>
+          <td>Tốt với plugin Yoast/RankMath</td>
+          <td><span class="check">Rất tốt</span> (control toàn bộ metadata, structured data)</td>
+        </tr>
+        <tr>
+          <td>Chi phí ban đầu</td>
+          <td><span class="check">Thấp hơn</span> (3–8 triệu)</td>
+          <td>Cao hơn (8–25 triệu tùy tính năng)</td>
+        </tr>
+        <tr>
+          <td>Chi phí duy trì</td>
+          <td>Cần update plugin thường xuyên, hosting tốn 100–300k/tháng</td>
+          <td><span class="check">Thấp</span> (deploy Vercel/Cloudflare miễn phí)</td>
+        </tr>
+        <tr>
+          <td>Tùy chỉnh tính năng</td>
+          <td>Giới hạn bởi plugin ecosystem</td>
+          <td><span class="check">Không giới hạn</span> — code gì cũng được</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Ví dụ thực tế: Salon booking — WordPress không đủ</h2>
+    <p>Một trong những dự án tôi làm gần đây là hệ thống đặt lịch cho salon tóc. Khách yêu cầu: khách tự chọn dịch vụ, chọn stylist, chọn giờ trống, nhận reminder tự động, và chủ salon có dashboard xem lịch theo ngày/tuần.</p>
+    <p>Lúc đầu tôi thử evaluate với WordPress + plugin Bookly. Vấn đề ngay lập tức: plugin Bookly tốt nhất thị trường (bản Pro $89/năm) không hỗ trợ multi-staff scheduling theo real-time, reminder Zalo, và dashboard custom theo yêu cầu. Muốn có thì phải mua thêm 3–4 add-on, tổng cộng $150+/năm, và giao diện vẫn cứng nhắc theo template.</p>
+    <p>Cuối cùng build bằng Next.js: toàn bộ logic custom, UI theo brand salon, gửi reminder qua Zalo ZNS, dashboard real-time. Chi phí cao hơn ban đầu nhưng không có phí subscription hàng năm và kiểm soát hoàn toàn. Salon tăng 43% lịch hẹn sau 8 tuần.</p>
+
+    <h2>Ví dụ ngược: Landing page đơn giản — WordPress là đủ và nhanh hơn</h2>
+    <p>Một công ty thương mại cần website giới thiệu sản phẩm, vài trang dịch vụ, form liên hệ. Không cần booking, không cần dashboard, không cần real-time gì cả. Budget 5 triệu, cần ra trong 1 tuần để dự hội chợ.</p>
+    <p>WordPress với theme Astra + Elementor Pro: xong trong 4 ngày, khách tự cập nhật nội dung được ngay, không cần gọi tôi mỗi khi muốn thay ảnh banner. Đây là trường hợp mà dùng Next.js custom sẽ là over-engineering — mất thời gian hơn, chi phí cao hơn, nhưng không tạo ra giá trị thêm gì đáng kể cho khách.</p>
+
+    <h2>Câu hỏi đúng để bắt đầu</h2>
+    <p>Trước khi hỏi "Next.js hay WordPress?", hãy trả lời những câu này:</p>
+    <ol>
+      <li>Website cần tính năng gì ngoài hiển thị thông tin? (đặt lịch, đặt hàng, dashboard, thanh toán...)</li>
+      <li>Bạn muốn tự cập nhật nội dung không, hay sẽ nhờ dev mỗi lần?</li>
+      <li>Budget bao nhiêu? Dự án này sẽ tồn tại bao lâu?</li>
+      <li>Bạn đang xây landing page hay đang xây một sản phẩm?</li>
+    </ol>
+    <p>Khi có câu trả lời rõ ràng cho 4 câu hỏi này, lựa chọn công nghệ thường sẽ tự nhiên rõ ràng theo. Không cần biết code để ra quyết định đúng — chỉ cần mô tả vấn đề thật rõ.</p>
+
+    <div class="cta-box">
+      <h3>Không chắc WordPress hay Next.js phù hợp với dự án bạn?</h3>
+      <p>Mô tả nhanh yêu cầu qua Zalo — tôi sẽ cho biết hướng nào phù hợp và estimate chi phí sơ bộ trong vòng 30 phút.</p>
+      <a href="https://zalo.me/0779854336" class="btn btn-primary" target="_blank">💬 Chat Zalo với Leo →</a>
+      <a href="/#contact" class="btn btn-ghost">Để lại email</a>
+    </div>
+
+    <div class="author-card">
+      <div class="author-avatar">L</div>
+      <div>
+        <div class="author-name">Leo — Leo Studio</div>
+        <div class="author-bio">AI-Native Next.js Developer. Chuyên xây web app + chatbot AI cho doanh nghiệp nhỏ và vừa tại Việt Nam. 4 sản phẩm live production, 20+ dự án đã triển khai.</div>
+      </div>
+    </div>
+
+    <div class="related">
+      <h2>Bài liên quan</h2>
+      <div class="related-grid">
+        <a href="/blog/cach-bao-gia-website-khach-viet.html" class="related-card">
+          <div class="related-card-tag">Kinh nghiệm freelance</div>
+          <div class="related-card-title">Cách báo giá website cho khách Việt Nam — không bị reject ngay từ đầu</div>
+        </a>
+        <a href="/blog/lam-ctv-web-kiem-them-thu-nhap.html" class="related-card">
+          <div class="related-card-tag">Kinh nghiệm freelance</div>
+          <div class="related-card-title">Làm CTV web: Kiếm thêm 5–10 triệu/tháng mà không cần biết code hay thiết kế</div>
+        </a>
+      </div>
+    </div>
+  </article>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div>© 2026 — Leo · AI × Web Studio · Next.js 16 + Gemini</div>
+    <div class="socials">
+      <a href="/#projects">Projects</a>
+      <a href="/#stack">Stack</a>
+      <a href="/#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<a href="https://zalo.me/0779854336" target="_blank" rel="noopener" id="ai-fab" aria-label="Nhắn Zalo cho Leo">
+  <span class="ai-fab-icon">💬</span>
+  <span class="ai-fab-label">Nhắn Zalo</span>
+</a>
+<style>
+  footer { padding: 40px 0; margin-top: 40px; text-align: center; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); }
+  footer .footer-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  footer .socials { display: flex; gap: 14px; }
+  footer .socials a { color: var(--muted); text-decoration: none; }
+  footer .socials a:hover { color: var(--accent); }
+  #ai-fab { position: fixed; bottom: 24px; right: 24px; z-index: 90; display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px 14px 16px; background: linear-gradient(135deg, var(--accent), #ff8c42); color: #0a0a0a; border-radius: 100px; font-weight: 700; font-size: 0.95rem; text-decoration: none; box-shadow: 0 16px 40px -10px var(--accent-glow), 0 0 0 1px rgba(255,255,255,0.08) inset; transition: transform 0.2s, box-shadow 0.2s; }
+  #ai-fab:hover { transform: translateY(-3px); box-shadow: 0 22px 52px -12px var(--accent-glow); }
+  .ai-fab-icon { font-size: 1.3rem; line-height: 1; }
+  @media (max-width: 640px) { #ai-fab { bottom: 16px; right: 16px; padding: 12px 16px; } .ai-fab-label { display: none; } .nav-links { display: none; } }
+</style>
+<script>
+  const navEl = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 60) navEl.style.background = 'rgba(10,10,10,0.92)';
+    else navEl.style.background = 'rgba(10,10,10,0.75)';
+  });
+</script>
+
+</body>
+</html>

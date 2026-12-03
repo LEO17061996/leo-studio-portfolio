@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1E1B4B"/>
+      <stop offset="100%" style="stop-color:#3730A3"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(99,102,241,0.15)"/>
+      <stop offset="100%" style="stop-color:rgba(99,102,241,0.05)"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#818CF8"/>
+      <stop offset="100%" style="stop-color:#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F59E0B"/>
+      <stop offset="100%" style="stop-color:#D97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <!-- Grid dots -->
+  <pattern id="dots" x="0" y="0" width="30" height="30" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="1" fill="rgba(255,255,255,0.04)"/>
+  </pattern>
+  <rect width="800" height="500" fill="url(#dots)"/>
+
+  <!-- Glow -->
+  <ellipse cx="600" cy="150" rx="220" ry="180" fill="rgba(99,102,241,0.12)" filter="url(#blur)"/>
+  <defs><filter id="blur"><feGaussianBlur stdDeviation="40"/></filter></defs>
+
+  <!-- Sidebar -->
+  <rect x="30" y="60" width="140" height="380" rx="12" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <!-- Logo -->
+  <rect x="48" y="80" width="26" height="26" rx="6" fill="#4F46E5"/>
+  <text x="62" y="98" font-family="Arial" font-size="11" font-weight="bold" fill="white" text-anchor="middle">TF</text>
+  <text x="82" y="98" font-family="Arial" font-size="12" font-weight="bold" fill="white">TaskFlow</text>
+  <!-- Nav items -->
+  <rect x="44" y="126" width="112" height="28" rx="7" fill="#4F46E5"/>
+  <text x="56" y="145" font-family="Arial" font-size="11" fill="white">▤ Tổng quan</text>
+  <text x="56" y="175" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.45)">📋 Đơn hàng</text>
+  <text x="56" y="202" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.45)">👥 Nhân viên</text>
+  <text x="56" y="229" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.45)">📅 Lịch làm việc</text>
+  <text x="56" y="256" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.45)">📊 Báo cáo</text>
+
+  <!-- Main content area -->
+  <!-- KPI Cards -->
+  <rect x="188" y="60" width="130" height="80" rx="10" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="204" y="85" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.5)">TỔNG ĐƠN</text>
+  <text x="204" y="112" font-family="Arial" font-size="26" font-weight="800" fill="#818CF8">128</text>
+
+  <rect x="332" y="60" width="130" height="80" rx="10" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="348" y="85" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.5)">ĐANG LÀM</text>
+  <text x="348" y="112" font-family="Arial" font-size="26" font-weight="800" fill="#F59E0B">32</text>
+
+  <rect x="476" y="60" width="130" height="80" rx="10" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="492" y="85" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.5)">DOANH THU</text>
+  <text x="492" y="112" font-family="Arial" font-size="26" font-weight="800" fill="#34D399">45.2M</text>
+
+  <rect x="620" y="60" width="130" height="80" rx="10" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="636" y="85" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.5)">ĐÚNG HẠN</text>
+  <text x="636" y="112" font-family="Arial" font-size="26" font-weight="800" fill="#A78BFA">94%</text>
+
+  <!-- Bar Chart -->
+  <rect x="188" y="158" width="320" height="180" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="204" y="182" font-family="Arial" font-size="12" font-weight="bold" fill="white">Đơn hàng 7 ngày</text>
+  <!-- Bars -->
+  <rect x="210" y="268" width="28" height="44" rx="3" fill="url(#bar1)" opacity="0.8"/>
+  <rect x="252" y="248" width="28" height="64" rx="3" fill="url(#bar1)" opacity="0.8"/>
+  <rect x="294" y="278" width="28" height="34" rx="3" fill="url(#bar1)" opacity="0.8"/>
+  <rect x="336" y="234" width="28" height="78" rx="3" fill="url(#bar2)"/>
+  <rect x="378" y="258" width="28" height="54" rx="3" fill="url(#bar1)" opacity="0.8"/>
+  <rect x="420" y="220" width="28" height="92" rx="3" fill="url(#bar2)"/>
+  <rect x="462" y="248" width="28" height="64" rx="3" fill="url(#bar1)" opacity="0.8"/>
+  <!-- Day labels -->
+  <text x="224" y="326" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.4)" text-anchor="middle">T2</text>
+  <text x="266" y="326" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.4)" text-anchor="middle">T3</text>
+  <text x="308" y="326" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.4)" text-anchor="middle">T4</text>
+  <text x="350" y="326" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.4)" text-anchor="middle">T5</text>
+  <text x="392" y="326" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.4)" text-anchor="middle">T6</text>
+  <text x="434" y="326" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.35)" font-weight="bold" text-anchor="middle">T7</text>
+  <text x="476" y="326" font-family="Arial" font-size="9" fill="rgba(255,255,255,0.4)" text-anchor="middle">CN</text>
+
+  <!-- Orders table -->
+  <rect x="188" y="352" width="560" height="88" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="204" y="374" font-family="Arial" font-size="11" font-weight="bold" fill="white">Đơn hàng hôm nay</text>
+  <!-- Table rows -->
+  <rect x="204" y="384" width="60" height="1" fill="rgba(255,255,255,0.08)"/>
+  <text x="204" y="398" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.6)">TF-1024</text>
+  <text x="280" y="398" font-family="Arial" font-size="10" fill="white">Nguyễn Thị Lan</text>
+  <text x="420" y="398" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.6)">Sửa máy lạnh</text>
+  <rect x="580" y="389" width="60" height="14" rx="7" fill="rgba(5,150,105,0.25)"/>
+  <text x="610" y="400" font-family="Arial" font-size="9" fill="#34D399" text-anchor="middle">Hoàn thành</text>
+
+  <text x="204" y="420" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.6)">TF-1025</text>
+  <text x="280" y="420" font-family="Arial" font-size="10" fill="white">Lê Văn Hùng</text>
+  <text x="420" y="420" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.6)">Nhuộm tóc</text>
+  <rect x="578" y="411" width="64" height="14" rx="7" fill="rgba(37,99,235,0.25)"/>
+  <text x="610" y="422" font-family="Arial" font-size="9" fill="#60A5FA" text-anchor="middle">Đang làm</text>
+
+  <!-- Status bar at top -->
+  <rect x="0" y="0" width="800" height="48" fill="rgba(0,0,0,0.3)"/>
+  <circle cx="26" cy="24" r="5" fill="#EF4444"/>
+  <circle cx="44" cy="24" r="5" fill="#F59E0B"/>
+  <circle cx="62" cy="24" r="5" fill="#10B981"/>
+  <text x="400" y="28" font-family="Arial" font-size="11" fill="rgba(255,255,255,0.4)" text-anchor="middle">taskflow-yr32.vercel.app/dashboard</text>
+</svg>

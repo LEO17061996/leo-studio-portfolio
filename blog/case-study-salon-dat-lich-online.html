@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case study: Salon tóc tăng 43% lịch hẹn sau khi từ bỏ Zalo — Leo Studio</title>
+  <meta name="description" content="Số liệu thực tế sau 8 tuần triển khai: 43% tăng lịch hẹn, giảm 2.5 giờ nhắn tin/ngày, tỷ lệ hủy lịch giảm 28%. Đây là câu chuyện của một salon tóc tại Q.7, HCM." />
+  <meta property="og:title" content="Case study: Salon tóc tăng 43% lịch hẹn sau khi từ bỏ Zalo — chuyển sang website đặt lịch tự động" />
+  <meta property="og:description" content="Số liệu thực tế sau 8 tuần triển khai: 43% tăng lịch hẹn, giảm 2.5 giờ nhắn tin/ngày, tỷ lệ hủy lịch giảm 28%." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://leo-studio.pages.dev/blog/case-study-salon-dat-lich-online.html" />
+  <meta property="og:image" content="https://leo-studio.pages.dev/images/blog/blog-salon.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://leo-studio.pages.dev/images/blog/blog-salon.jpg" />
+  <meta name="author" content="Leo — Leo Studio" />
+  <link rel="canonical" href="https://leo-studio.pages.dev/blog/case-study-salon-dat-lich-online.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Case study: Salon tóc tăng 43% lịch hẹn sau khi từ bỏ Zalo — chuyển sang website đặt lịch tự động",
+    "author": { "@type": "Person", "name": "Leo", "url": "https://leo-studio.pages.dev" },
+    "publisher": { "@type": "Organization", "name": "Leo Studio", "url": "https://leo-studio.pages.dev" },
+    "datePublished": "2026-05-27",
+    "description": "Số liệu thực tế sau 8 tuần triển khai: 43% tăng lịch hẹn, giảm 2.5 giờ nhắn tin/ngày, tỷ lệ hủy lịch giảm 28%.",
+    "url": "https://leo-studio.pages.dev/blog/case-study-salon-dat-lich-online.html"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0a0a0a;
+      --bg-soft: #111;
+      --card: #161616;
+      --card-hover: #1c1c1c;
+      --border: #262626;
+      --border-strong: #333;
+      --text: #f5f5f5;
+      --muted: #a1a1a1;
+      --muted-2: #6b6b6b;
+      --accent: #ff6b35;
+      --accent2: #ff8c42;
+      --accent-soft: rgba(255, 107, 53, 0.12);
+      --accent-glow: rgba(255, 107, 53, 0.35);
+    }
+    body { background: var(--bg); color: var(--text); font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.7; font-size: 1rem; }
+    ::selection { background: var(--accent); color: #000; }
+    nav {
+      position: fixed; top: 0; left: 0; right: 0;
+      padding: 14px 0;
+      background: rgba(10, 10, 10, 0.75);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      z-index: 100;
+    }
+    nav .nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.15rem; display: flex; align-items: center; gap: 8px; color: var(--text); text-decoration: none; }
+    .logo .dot { width: 10px; height: 10px; background: var(--accent); border-radius: 50%; box-shadow: 0 0 12px var(--accent-glow); animation: pulse 2.4s infinite; }
+    @keyframes pulse { 50% { opacity: 0.3; transform: scale(0.85); } }
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta { padding: 8px 16px; background: var(--accent); color: #000 !important; border-radius: 6px; font-weight: 600; }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    .hero { padding: 96px 0 40px; border-bottom: 1px solid var(--border); }
+    .category-tag { display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); background: rgba(255,107,53,0.1); border: 1px solid rgba(255,107,53,0.25); padding: 4px 12px; border-radius: 99px; margin-bottom: 20px; }
+    .hero h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; line-height: 1.25; margin-bottom: 16px; }
+    .hero-meta { font-size: 0.85rem; color: var(--muted); display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; }
+    .hero-lead { font-size: 1.05rem; color: #ccc; padding: 20px; background: var(--card); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; }
+    article { padding: 40px 0 64px; }
+    h2 { font-size: 1.4rem; font-weight: 700; margin: 40px 0 16px; color: var(--text); }
+    h3 { font-size: 1.1rem; font-weight: 600; margin: 28px 0 12px; color: var(--accent2); }
+    p { margin-bottom: 18px; color: #ccc; }
+    strong { color: var(--text); }
+    ul, ol { padding-left: 24px; margin-bottom: 18px; color: #ccc; }
+    li { margin-bottom: 8px; line-height: 1.65; }
+    li::marker { color: var(--accent); }
+    .highlight { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 28px 0; }
+    .highlight.orange { border-left: 3px solid var(--accent); }
+    .highlight p { margin-bottom: 0; }
+    .metric-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 28px 0; }
+    .metric-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; text-align: center; }
+    .metric-number { font-size: 2rem; font-weight: 800; color: var(--accent); line-height: 1; margin-bottom: 6px; }
+    .metric-label { font-size: 0.8rem; color: var(--muted); line-height: 1.4; }
+    table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 0.9rem; }
+    th { background: var(--card); color: var(--text); padding: 12px 16px; text-align: left; border-bottom: 2px solid var(--accent); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    td { padding: 12px 16px; border-bottom: 1px solid var(--border); color: #ccc; }
+    tr:last-child td { border-bottom: none; }
+    .check { color: #10b981; font-weight: 700; }
+    .cross { color: #ef4444; }
+    .cta-box { background: linear-gradient(135deg, rgba(255,107,53,0.12), rgba(255,140,66,0.06)); border: 1px solid rgba(255,107,53,0.3); border-radius: 16px; padding: 36px 32px; text-align: center; margin: 48px 0 0; }
+    .cta-box h3 { font-size: 1.3rem; margin-bottom: 10px; color: var(--text); }
+    .cta-box p { color: var(--muted); margin-bottom: 24px; font-size: 0.95rem; }
+    .btn { display: inline-block; padding: 13px 28px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: all 0.2s; }
+    .btn-primary { background: var(--accent); color: #000; }
+    .btn-ghost { border: 1px solid var(--border); color: var(--text); margin-left: 12px; }
+    .author-card { display: flex; gap: 16px; align-items: flex-start; padding: 24px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; margin-top: 48px; }
+    .author-avatar { width: 48px; height: 48px; border-radius: 50%; background: var(--accent); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.1rem; flex-shrink: 0; }
+    .author-name { font-weight: 600; margin-bottom: 4px; }
+    .author-bio { font-size: 0.85rem; color: var(--muted); }
+    .related { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--border); }
+    .related h2 { margin-top: 0; font-size: 1.1rem; margin-bottom: 20px; }
+    .related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .related-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 18px; text-decoration: none; transition: border-color 0.2s; display: block; }
+    .related-card:hover { border-color: var(--accent); }
+    .related-card-tag { font-size: 0.75rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+    .related-card-title { font-size: 0.9rem; font-weight: 600; color: var(--text); line-height: 1.4; }
+    @media (max-width: 600px) { .metric-grid { grid-template-columns: 1fr 1fr; } .related-grid { grid-template-columns: 1fr; } .cta-box { padding: 24px 20px; } .btn-ghost { margin-left: 0; margin-top: 10px; display: block; } }
+
+    .article-hero-img { margin: 0 0 40px; border-radius: 12px; overflow: hidden; max-height: 420px; }
+    .article-hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PBZM2NG1DH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PBZM2NG1DH');
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="logo"><span class="dot"></span> Leo<span style="color:var(--accent)">.</span></a>
+    <ul class="nav-links">
+      <li><a href="/#services">Dịch vụ</a></li>
+      <li><a href="/#projects">Dự án</a></li>
+      <li><a href="/#stack">Stack</a></li>
+      <li><a href="/#pricing">Báo giá</a></li>
+      <li><a href="/blog.html">Blog</a></li>
+      <li><a href="/#about">Về tôi</a></li>
+      <li><a href="/#contact" class="nav-cta">Liên hệ</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="hero">
+    <span class="category-tag">Case Study</span>
+    <h1>Case study: Salon tóc tăng 43% lịch hẹn sau khi từ bỏ Zalo — chuyển sang website đặt lịch tự động</h1>
+    <div class="hero-meta">
+      <span>27/05/2026</span>
+      <span>6 phút đọc</span>
+      <span>Leo — Leo Studio</span>
+    </div>
+    <div class="hero-lead">
+      8 tuần sau khi chuyển từ nhận lịch qua Zalo sang website đặt lịch tự động: lịch hẹn tăng 43%, thời gian nhắn tin giảm từ 2.5 giờ xuống 30 phút/ngày, tỷ lệ hủy lịch giảm từ 35% xuống 25%. Và một điều bất ngờ mà chủ salon không ngờ tới.
+    </div>
+  </div>
+
+  <div class="article-hero-img">
+    <img src="../images/blog/blog-salon.jpg" alt="Salon tóc hiện đại Việt Nam với tablet đặt lịch online" />
+  </div>
+  <article>
+    <h2>Bối cảnh: Salon tóc Q.7, 4 nhân viên, doanh thu 40–50 triệu/tháng</h2>
+    <p>Đây là salon tóc tại Quận 7, TP.HCM — không tiết lộ tên theo yêu cầu của chủ. Quy mô nhỏ: 4 nhân viên (2 stylist, 1 nail technician, 1 lễ tân kiêm cashier), doanh thu ổn định 40–50 triệu/tháng, có lượng khách quen tốt sau 3 năm hoạt động.</p>
+    <p>Toàn bộ việc nhận lịch được thực hiện qua Zalo cá nhân của chủ salon. Khách nhắn tin, chủ hoặc lễ tân check lịch thủ công, confirm, ghi vào sổ. Quy trình này không thay đổi suốt 3 năm.</p>
+
+    <h2>Vấn đề: Những thứ không nhìn thấy trên báo cáo doanh thu</h2>
+    <p>Từ bên ngoài, salon hoạt động ổn. Doanh thu đều, khách quen nhiều. Nhưng khi ngồi lại phân tích chi tiết, có một số vấn đề ngầm đang kéo tụt tiềm năng của salon mà không ai để ý vì nó xảy ra từ từ, mỗi ngày một chút.</p>
+
+    <h3>Vấn đề 1 — 2.5–3 giờ nhắn tin mỗi ngày</h3>
+    <p>Một ca làm việc điển hình của lễ tân: sáng check Zalo, trả lời các tin nhắn hỏi lịch từ tối hôm trước, gọi điện confirm cho 3–4 khách chưa trả lời. Giữa ca, liên tục check inbox khi có khách hỏi. Chiều tổng hợp lịch ngày mai, nhắn nhắc từng người. Tổng cộng khoảng 2.5–3 tiếng ngày nào cũng vậy — và đây là thời gian của người đáng lẽ phải dành cho việc phục vụ khách đang ngồi trong salon.</p>
+
+    <h3>Vấn đề 2 — Tỷ lệ hủy lịch 35%</h3>
+    <p>Khách đặt lịch qua Zalo, salon confirm, nhưng đến ngày thì không đến và không báo. Theo tracking thủ công của chủ salon, tỷ lệ này vào khoảng 35% — tức là cứ 3 lịch hẹn thì có hơn 1 lịch bị bỏ. Mỗi slot bị hủy mà không báo trước là một tiếng đồng hồ của stylist ngồi không, không có doanh thu.</p>
+
+    <h3>Vấn đề 3 — Double-booking vào giờ cao điểm</h3>
+    <p>Khi có 2 người cùng hỏi lịch một lúc mà lễ tân đang bận phục vụ khách trong salon, dễ xảy ra tình huống confirm nhầm cùng một khung giờ cho hai khách khác nhau. Tháng nào cũng có 2–3 lần xử lý tình huống này, và lần nào cũng ảnh hưởng đến trải nghiệm của ít nhất một khách.</p>
+
+    <h3>Vấn đề 4 — Không có dữ liệu kinh doanh</h3>
+    <p>Chủ salon không biết chính xác dịch vụ nào đang bán chạy nhất, stylist nào được khách chọn nhiều nhất, hay giờ nào trong tuần có nhu cầu cao nhất. Tất cả nằm trong óc của người làm nhiều năm và trong sổ tay giấy không ai đọc lại.</p>
+
+    <h2>Giải pháp: Website đặt lịch tự động xây bằng Next.js</h2>
+    <p>Thay vì vá từng vấn đề riêng lẻ, giải pháp là xây một hệ thống đặt lịch tập trung có thể giải quyết cả 4 vấn đề cùng lúc.</p>
+
+    <h3>Tính năng chính của hệ thống</h3>
+    <ul>
+      <li><strong>Đặt lịch self-service</strong>: Khách truy cập website, chọn dịch vụ (cắt, nhuộm, uốn, nail...), chọn stylist, chọn khung giờ trống thực tế theo lịch hiện tại.</li>
+      <li><strong>Reminder tự động qua Zalo ZNS</strong>: 24 giờ trước lịch hẹn và 2 giờ trước lịch hẹn, hệ thống tự động gửi tin nhắn nhắc nhở kèm option "Xác nhận" hoặc "Hủy/Dời lịch".</li>
+      <li><strong>Dashboard quản lý cho chủ salon</strong>: Xem lịch theo ngày/tuần, thống kê dịch vụ, doanh thu, và cảnh báo khi có khung giờ sắp trống.</li>
+      <li><strong>Quản lý lịch theo stylist</strong>: Mỗi stylist có lịch độc lập, khách chọn đúng người, không bao giờ double-booking.</li>
+    </ul>
+
+    <h3>Quá trình triển khai — 7 ngày build, 1 tuần chạy song song</h3>
+    <p>Ngày 1–7: build và test hệ thống. Ngày 8–14: chạy song song — khách cũ vẫn có thể nhắn Zalo như bình thường, nhưng lễ tân chủ động mời khách thử đặt lịch qua website mới. Sau 1 tuần chạy thử, kết quả đủ tốt để chuyển hoàn toàn và tắt nhận lịch qua Zalo cá nhân.</p>
+    <p>Phần khó nhất không phải kỹ thuật — mà là thuyết phục chủ salon tin tưởng rằng khách sẽ dùng website thay vì nhắn Zalo. Thực tế: khi website dễ dùng và trực quan, khách thích dùng hơn vì không cần chờ confirm thủ công.</p>
+
+    <h2>Kết quả sau 8 tuần</h2>
+
+    <div class="metric-grid">
+      <div class="metric-card">
+        <div class="metric-number">+43%</div>
+        <div class="metric-label">Lịch hẹn mỗi tuần<br>(từ ~70 lên ~100)</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-number">-28%</div>
+        <div class="metric-label">Tỷ lệ hủy lịch<br>(35% → 25%)</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-number">-80%</div>
+        <div class="metric-label">Thời gian nhắn tin<br>(2.5h → 30 phút/ngày)</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-number">0</div>
+        <div class="metric-label">Double-booking<br>trong 8 tuần</div>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Chỉ số</th>
+          <th>Trước</th>
+          <th>Sau 8 tuần</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Lịch hẹn/tuần</td>
+          <td>~70</td>
+          <td><span class="check">~100 (+43%)</span></td>
+        </tr>
+        <tr>
+          <td>Tỷ lệ hủy lịch</td>
+          <td>35%</td>
+          <td><span class="check">25% (-28%)</span></td>
+        </tr>
+        <tr>
+          <td>Thời gian nhắn tin/ngày</td>
+          <td>2.5 giờ</td>
+          <td><span class="check">30 phút</span></td>
+        </tr>
+        <tr>
+          <td>Double-booking</td>
+          <td>2–3 lần/tháng</td>
+          <td><span class="check">0</span></td>
+        </tr>
+        <tr>
+          <td>Data dịch vụ bán chạy</td>
+          <td>Không có</td>
+          <td><span class="check">Dashboard real-time</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Điều bất ngờ: Khách mới đặt lịch lúc 10–11 giờ đêm</h2>
+    <p>Đây là điều không ai dự đoán trước, và theo tôi là insight có giá trị nhất từ toàn bộ dự án.</p>
+    <p>Khi phân tích log đặt lịch sau 8 tuần, một pattern rõ ràng xuất hiện: <strong>khoảng 22–25% tổng số lịch hẹn được đặt sau 10 giờ tối</strong> — khung giờ mà trước đây salon không có ai trực Zalo.</p>
+    <p>Những người này là ai? Phần lớn là khách mới, không phải khách quen. Họ đang browse Instagram hoặc Google vào buổi tối, tìm salon gần nhà, vào website, thấy có thể đặt ngay, và đặt luôn trong đêm đó. Nếu không có website đặt lịch tự động, những khách này sẽ mở Zalo của salon, thấy không có ai online, và tiếp tục scroll tìm salon khác.</p>
+    <p>Đây là lý do quan trọng nhất mà lịch hẹn tăng 43% — không chỉ vì nhắc lịch tốt hơn hay giảm hủy, mà vì <strong>salon bắt đầu phục vụ một phân khúc khách hoàn toàn mới mà trước đây invisible với họ</strong>.</p>
+
+    <h3>Bonus: Phát hiện dịch vụ "nhuộm ombre" chiếm 40% doanh thu</h3>
+    <p>Sau 4 tuần có dashboard, chủ salon phát hiện dịch vụ "nhuộm ombre" — mà trước đây được coi là một trong nhiều dịch vụ bình thường — thực ra chiếm gần 40% tổng doanh thu. Từ insight đó, họ quyết định đầu tư thêm vào training cho stylist thứ 3, mua thêm thuốc nhuộm cao cấp, và đẩy dịch vụ này lên content mạng xã hội. Điều này chỉ biết được khi có dữ liệu.</p>
+
+    <div class="cta-box">
+      <h3>Salon của bạn có đang nhận lịch qua Zalo cá nhân không?</h3>
+      <p>Xem demo hệ thống đặt lịch — hoặc nhắn Leo qua Zalo để trao đổi xem giải pháp nào phù hợp với quy mô salon bạn.</p>
+      <a href="https://zalo.me/0779854336" class="btn btn-primary" target="_blank">💬 Chat Zalo với Leo →</a>
+      <a href="/#contact" class="btn btn-ghost">Để lại email</a>
+    </div>
+
+    <div class="author-card">
+      <div class="author-avatar">L</div>
+      <div>
+        <div class="author-name">Leo — Leo Studio</div>
+        <div class="author-bio">AI-Native Next.js Developer. Chuyên xây web app + chatbot AI cho doanh nghiệp nhỏ và vừa tại Việt Nam. 4 sản phẩm live production, 20+ dự án đã triển khai.</div>
+      </div>
+    </div>
+
+    <div class="related">
+      <h2>Bài liên quan</h2>
+      <div class="related-grid">
+        <a href="/blog/ai-chatbot-shop-ban-le.html" class="related-card">
+          <div class="related-card-tag">AI cho doanh nghiệp nhỏ</div>
+          <div class="related-card-title">Chatbot AI giúp shop bán lẻ tự động chăm sóc khách 24/7</div>
+        </a>
+        <a href="/blog/tu-dong-hoa-shop-online.html" class="related-card">
+          <div class="related-card-tag">AI cho doanh nghiệp nhỏ</div>
+          <div class="related-card-title">Tự động hóa 3 việc tốn thời gian nhất của chủ shop online</div>
+        </a>
+      </div>
+    </div>
+  </article>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div>© 2026 — Leo · AI × Web Studio · Next.js 16 + Gemini</div>
+    <div class="socials">
+      <a href="/#projects">Projects</a>
+      <a href="/#stack">Stack</a>
+      <a href="/#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<a href="https://zalo.me/0779854336" target="_blank" rel="noopener" id="ai-fab" aria-label="Nhắn Zalo cho Leo">
+  <span class="ai-fab-icon">💬</span>
+  <span class="ai-fab-label">Nhắn Zalo</span>
+</a>
+<style>
+  footer { padding: 40px 0; margin-top: 40px; text-align: center; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); }
+  footer .footer-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  footer .socials { display: flex; gap: 14px; }
+  footer .socials a { color: var(--muted); text-decoration: none; }
+  footer .socials a:hover { color: var(--accent); }
+  #ai-fab { position: fixed; bottom: 24px; right: 24px; z-index: 90; display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px 14px 16px; background: linear-gradient(135deg, var(--accent), #ff8c42); color: #0a0a0a; border-radius: 100px; font-weight: 700; font-size: 0.95rem; text-decoration: none; box-shadow: 0 16px 40px -10px var(--accent-glow), 0 0 0 1px rgba(255,255,255,0.08) inset; transition: transform 0.2s, box-shadow 0.2s; }
+  #ai-fab:hover { transform: translateY(-3px); box-shadow: 0 22px 52px -12px var(--accent-glow); }
+  .ai-fab-icon { font-size: 1.3rem; line-height: 1; }
+  @media (max-width: 640px) { #ai-fab { bottom: 16px; right: 16px; padding: 12px 16px; } .ai-fab-label { display: none; } .nav-links { display: none; } }
+</style>
+<script>
+  const navEl = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 60) navEl.style.background = 'rgba(10,10,10,0.92)';
+    else navEl.style.background = 'rgba(10,10,10,0.75)';
+  });
+</script>
+
+</body>
+</html>

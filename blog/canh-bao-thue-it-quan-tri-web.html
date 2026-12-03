@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>6 cảnh báo cho chủ doanh nghiệp khi thuê IT quản trị web — Leo Studio</title>
+  <meta name="description" content="Câu chuyện thật: chủ DN thuê IT riêng quản trị web, kết quả web bị hack + IT tạo folder lạ chiếm 6GB host. 6 cảnh báo và bài học cho chủ DN khi giao quyền IT." />
+  <meta property="og:title" content="6 cảnh báo cho chủ doanh nghiệp khi thuê IT quản trị web" />
+  <meta property="og:description" content="Thuê IT lương 8–12tr/tháng tưởng tiết kiệm, nhưng IT thiếu kinh nghiệm có thể làm web hack, mất data, gắn backlink ẩn. 6 cảnh báo từ case thật." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://leo-studio.pages.dev/blog/canh-bao-thue-it-quan-tri-web.html" />
+  <meta property="og:image" content="https://leo-studio.pages.dev/images/blog/blog-canh-bao-it.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://leo-studio.pages.dev/images/blog/blog-canh-bao-it.jpg" />
+  <meta name="author" content="Leo — Leo Studio" />
+  <link rel="canonical" href="https://leo-studio.pages.dev/blog/canh-bao-thue-it-quan-tri-web.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "6 cảnh báo cho chủ doanh nghiệp khi thuê IT quản trị web",
+    "author": { "@type": "Person", "name": "Leo", "url": "https://leo-studio.pages.dev" },
+    "publisher": { "@type": "Organization", "name": "Leo Studio", "url": "https://leo-studio.pages.dev" },
+    "datePublished": "2026-05-28",
+    "description": "Bài học từ case thật về việc chủ DN giao toàn quyền cho IT thuê ngoài và những hậu quả không lường trước.",
+    "url": "https://leo-studio.pages.dev/blog/canh-bao-thue-it-quan-tri-web.html"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0a0a0a;
+      --bg-soft: #111;
+      --card: #161616;
+      --card-hover: #1c1c1c;
+      --border: #262626;
+      --border-strong: #333;
+      --text: #f5f5f5;
+      --muted: #a1a1a1;
+      --muted-2: #6b6b6b;
+      --accent: #ff6b35;
+      --accent2: #ff8c42;
+      --accent-soft: rgba(255, 107, 53, 0.12);
+      --accent-glow: rgba(255, 107, 53, 0.35);
+    }
+    body { background: var(--bg); color: var(--text); font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.7; font-size: 1rem; }
+    ::selection { background: var(--accent); color: #000; }
+    nav {
+      position: fixed; top: 0; left: 0; right: 0;
+      padding: 14px 0;
+      background: rgba(10, 10, 10, 0.75);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      z-index: 100;
+    }
+    nav .nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.15rem; display: flex; align-items: center; gap: 8px; color: var(--text); text-decoration: none; }
+    .logo .dot { width: 10px; height: 10px; background: var(--accent); border-radius: 50%; box-shadow: 0 0 12px var(--accent-glow); animation: pulse 2.4s infinite; }
+    @keyframes pulse { 50% { opacity: 0.3; transform: scale(0.85); } }
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta { padding: 8px 16px; background: var(--accent); color: #000 !important; border-radius: 6px; font-weight: 600; }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    .hero { padding: 96px 0 40px; border-bottom: 1px solid var(--border); }
+    .category-tag { display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); background: rgba(255,107,53,0.1); border: 1px solid rgba(255,107,53,0.25); padding: 4px 12px; border-radius: 99px; margin-bottom: 20px; }
+    .hero h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; line-height: 1.25; margin-bottom: 16px; }
+    .hero-meta { font-size: 0.85rem; color: var(--muted); display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; }
+    .hero-lead { font-size: 1.1rem; color: #ccc; line-height: 1.7; padding: 20px; background: var(--card); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; }
+    article { padding: 40px 0 64px; }
+    h2 { font-size: 1.4rem; font-weight: 700; margin: 40px 0 16px; color: var(--text); }
+    h3 { font-size: 1.1rem; font-weight: 600; margin: 28px 0 12px; color: var(--accent2); }
+    p { margin-bottom: 18px; color: #ccc; }
+    strong { color: var(--text); }
+    ul, ol { padding-left: 24px; margin-bottom: 18px; color: #ccc; }
+    li { margin-bottom: 8px; line-height: 1.65; }
+    li::marker { color: var(--accent); }
+    .highlight { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 28px 0; }
+    .highlight.orange { border-left: 3px solid var(--accent); }
+    .highlight p { margin-bottom: 0; }
+    .quote-block { border-left: 3px solid var(--border); padding: 4px 20px; margin: 24px 0; }
+    .quote-block p { color: var(--muted); font-style: italic; }
+    .warning-list { counter-reset: warns; list-style: none; padding: 0; margin: 24px 0; }
+    .warning-list li { counter-increment: warns; display: flex; gap: 16px; margin-bottom: 22px; align-items: flex-start; padding: 16px 18px; background: var(--card); border: 1px solid var(--border); border-radius: 10px; }
+    .warning-list li::before { content: counter(warns); min-width: 36px; height: 36px; background: var(--accent); color: #000; font-weight: 800; font-size: 0.95rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .warning-list strong { display: block; color: var(--text); margin-bottom: 4px; font-size: 1rem; }
+    .warning-list span { font-size: 0.92rem; color: var(--muted); line-height: 1.6; }
+    .cta-box { background: linear-gradient(135deg, rgba(255,107,53,0.12), rgba(255,140,66,0.06)); border: 1px solid rgba(255,107,53,0.3); border-radius: 16px; padding: 36px 32px; text-align: center; margin: 48px 0 0; }
+    .cta-box h3 { font-size: 1.3rem; margin-bottom: 10px; color: var(--text); }
+    .cta-box p { color: var(--muted); margin-bottom: 24px; font-size: 0.95rem; }
+    .btn { display: inline-block; padding: 13px 28px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: all 0.2s; }
+    .btn-primary { background: var(--accent); color: #000; }
+    .btn-primary:hover { background: var(--accent2); transform: translateY(-1px); }
+    .btn-ghost { border: 1px solid var(--border); color: var(--text); margin-left: 12px; }
+    .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+    .author-card { display: flex; gap: 16px; align-items: flex-start; padding: 24px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; margin-top: 48px; }
+    .author-avatar { width: 48px; height: 48px; border-radius: 50%; background: var(--accent); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.1rem; flex-shrink: 0; }
+    .author-name { font-weight: 600; margin-bottom: 4px; }
+    .author-bio { font-size: 0.85rem; color: var(--muted); }
+    .related { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--border); }
+    .related h2 { margin-top: 0; font-size: 1.1rem; margin-bottom: 20px; }
+    .related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .related-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 18px; text-decoration: none; transition: border-color 0.2s; }
+    .related-card:hover { border-color: var(--accent); }
+    .related-card-tag { font-size: 0.75rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+    .related-card-title { font-size: 0.9rem; font-weight: 600; color: var(--text); line-height: 1.4; }
+    @media (max-width: 600px) {
+      .related-grid { grid-template-columns: 1fr; }
+      .cta-box { padding: 24px 20px; }
+      .btn-ghost { margin-left: 0; margin-top: 10px; display: block; }
+    }
+    footer { padding: 32px 0; border-top: 1px solid var(--border); margin-top: 60px; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; color: var(--muted); flex-wrap: wrap; gap: 16px; }
+    .footer-inner .socials { display: flex; gap: 18px; }
+    .footer-inner .socials a { color: var(--muted); text-decoration: none; }
+    .footer-inner .socials a:hover { color: var(--accent); }
+    #ai-fab { position: fixed; bottom: 24px; right: 24px; background: var(--accent); color: #000; padding: 12px 18px; border-radius: 99px; font-weight: 700; text-decoration: none; box-shadow: 0 6px 24px var(--accent-glow); display: inline-flex; align-items: center; gap: 8px; z-index: 99; transition: transform 0.2s; }
+    #ai-fab:hover { transform: translateY(-2px); }
+  </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PBZM2NG1DH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PBZM2NG1DH');
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="logo"><span class="dot"></span> Leo<span style="color:var(--accent)">.</span></a>
+    <ul class="nav-links">
+      <li><a href="/#services">Dịch vụ</a></li>
+      <li><a href="/#projects">Dự án</a></li>
+      <li><a href="/#stack">Stack</a></li>
+      <li><a href="/#pricing">Báo giá</a></li>
+      <li><a href="/blog.html">Blog</a></li>
+      <li><a href="/#about">Về tôi</a></li>
+      <li><a href="/#contact" class="nav-cta">Liên hệ</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="hero">
+    <span class="category-tag">Cảnh báo · Quản trị web</span>
+    <h1>6 cảnh báo cho chủ doanh nghiệp khi thuê IT quản trị web — Case thật</h1>
+    <div class="hero-meta">
+      <span>📅 28/05/2026</span>
+      <span>⏱ 5 phút đọc</span>
+      <span>✍️ Leo — Leo Studio</span>
+    </div>
+    <div class="hero-lead">
+      Thuê IT lương 8–12tr/tháng để quản trị web tưởng tiết kiệm, nhưng IT thiếu kinh nghiệm hoặc làm việc thiếu cam kết có thể khiến web bị hack, mất data, host bị chiếm dung lượng bởi file lạ. Bài này kể một case rất thật và 6 cảnh báo cụ thể cho chủ doanh nghiệp.
+    </div>
+  </div>
+
+  <article>
+
+    <h2>Câu chuyện thật: Web 5 năm vận hành ổn định, thuê thêm IT là sự cố nối tiếp</h2>
+
+    <p>Một chủ doanh nghiệp ở miền Trung thuê đơn vị X làm website từ 2020. Suốt 5 năm web chạy ổn định, đơn vị X support miễn phí 24/7, host nâng từ 5GB lên 10GB cũng không tính phí.</p>
+
+    <p>Đầu năm 2026, chủ DN quyết định <strong>thuê IT riêng</strong> vào quản trị web — vì nghĩ "có người trong nhà cho chủ động hơn". Vài tuần sau, web bị hack. Đơn vị X hỗ trợ check, xử lý tạm, đưa hướng tư vấn triệt để. Sau đó IT yêu cầu được cấp toàn quyền: admin web, hosting, database. Đơn vị X bàn giao đầy đủ. Khách cam kết:</p>
+
+    <div class="quote-block">
+      <p>"Em chịu trách nhiệm về sau ạ."</p>
+    </div>
+
+    <p>Vài tháng sau, web không vào được. IT gọi đơn vị X cầu cứu (dù đã có toàn quyền admin + host). Khi check, đơn vị X phát hiện <strong>dung lượng host 10GB bị phình lên 12GB</strong> — trong đó có một thư mục lạ tên <code>V2</code> nằm ngoài <code>public_html</code> chiếm tận 6GB, kèm theo nhiều file <code>.php</code> không rõ nguồn gốc.</p>
+
+    <p>IT thừa nhận folder V2 đó là do mình tạo, nhưng <strong>không giải thích được mục đích cụ thể</strong>. Đơn vị X xóa folder lạ, nâng host lên 15GB miễn phí, hỗ trợ kỹ thuật xử lý hack.</p>
+
+    <p>Khi đơn vị X show báo cáo chi tiết về điểm hack + cách xử lý, IT phản ứng tiêu cực, để lại một câu khó chịu rồi thoát group:</p>
+
+    <div class="quote-block">
+      <p>"Anh quăng 1 đống thứ lên đây, chả biết anh thể hiện cái quái gì?"</p>
+    </div>
+
+    <p>Câu chuyện chưa kết thúc — chủ DN vẫn phải tự xoay với người IT mà mình thuê, web vẫn chưa chạy lại hoàn toàn lúc bài viết này được viết. Đây không phải case duy nhất. Tình huống IT nghỉ việc xóa sạch database, gắn backlink ẩn để bán cho bên khác, hoặc clone theme đem đi bán — không hiếm.</p>
+
+    <h2>6 cảnh báo cho chủ doanh nghiệp khi thuê IT quản trị web</h2>
+
+    <ul class="warning-list">
+      <li>
+        <div>
+          <strong>Biết rõ năng lực của IT mình thuê</strong>
+          <span>Trước khi giao quyền, hỏi cụ thể: bạn IT này đã từng xử lý hack chưa? Quản trị bao nhiêu site? Có làm WordPress / Next.js / Laravel không? Đừng giao web cho người không có hồ sơ rõ ràng.</span>
+        </div>
+      </li>
+      <li>
+        <div>
+          <strong>Đổi mật khẩu admin ngay sau khi nhận bàn giao</strong>
+          <span>Đây là điều cơ bản nhất nhưng đa phần chủ DN bỏ qua. Pass admin được cấp 5 năm trước mà chưa đổi = mọi nhân sự cũ vẫn vào được. Quy tắc: nhận bàn giao → đổi pass admin + database trong 24 giờ.</span>
+        </div>
+      </li>
+      <li>
+        <div>
+          <strong>Không rút toàn quyền của đơn vị thiết kế nếu vẫn dùng host của họ</strong>
+          <span>Logic đơn giản: đơn vị thiết kế web hiểu rõ source code + hạ tầng nhất. Nếu host vẫn do họ cung cấp, giữ họ trong team quản trị (ít nhất ở vai trò backup) sẽ giảm rủi ro khi có sự cố. Rút quyền họ rồi gọi cầu cứu khi web sập là tình huống tệ cho cả 2 bên.</span>
+        </div>
+      </li>
+      <li>
+        <div>
+          <strong>Hiểu rõ ai chịu trách nhiệm bảo mật web</strong>
+          <span>Sau khi nghiệm thu và bàn giao, <strong>trách nhiệm bảo mật là của chủ DN — không phải đơn vị thiết kế hay nhà cung cấp hosting</strong>. Trừ khi có hợp đồng bảo trì riêng. Đây là điểm khiến nhiều chủ DN bất ngờ.</span>
+        </div>
+      </li>
+      <li>
+        <div>
+          <strong>Chủ DN cần kiến thức cơ bản về web</strong>
+          <span>Không cần biết code, nhưng cần biết: web đang dùng platform gì, host ở đâu, ai có quyền admin, database backup ở đâu. Thiếu kiến thức cơ bản = IT có thể "làm gì cũng được" mà chủ DN không biết.</span>
+        </div>
+      </li>
+      <li>
+        <div>
+          <strong>Có quy trình bàn giao + audit định kỳ</strong>
+          <span>Mỗi quý nên check 1 lần: backup data còn không, có file lạ trên host không, plugin / package có update không, GSC / GA có quyền của ai. 10 phút audit mỗi quý tiết kiệm hàng chục giờ xử lý sự cố sau này.</span>
+        </div>
+      </li>
+    </ul>
+
+    <h2>Lựa chọn thay thế: Outsource bảo trì web cho 1 đơn vị uy tín</h2>
+
+    <p>Lương 1 IT inhouse: 8–15tr/tháng + bảo hiểm + thưởng. Nhưng IT 1 người khó cover hết: code, hạ tầng, bảo mật, SEO, content. Khi IT đó nghỉ, kiến thức bị mất theo người.</p>
+
+    <p>Giải pháp linh hoạt hơn cho doanh nghiệp vừa và nhỏ: <strong>outsource bảo trì web cho đơn vị chuyên nghiệp</strong>. Chi phí thấp hơn 1 nhân sự inhouse, có team hỗ trợ luân phiên, có cam kết bằng hợp đồng.</p>
+
+    <div class="highlight orange">
+      <p><strong>Tóm lại:</strong> Thuê IT để quản trị web không sai. Nhưng phải có quy trình rõ ràng, giao quyền có kiểm soát, và đừng bao giờ rút hết quyền của đơn vị thiết kế web — đặc biệt khi vẫn dùng host của họ.</p>
+    </div>
+
+    <h2>Bên mình có gói bảo trì web trọn gói</h2>
+
+    <p>Nếu anh chị đang vận hành web doanh nghiệp và muốn yên tâm không lo sự cố, Leo Studio (AI Agency) có 2 gói:</p>
+
+    <ul>
+      <li><strong>Bảo trì cơ bản — 500k–1tr/tháng:</strong> update plugin / package, backup hàng tuần, check bảo mật cơ bản, hỗ trợ sự cố nhỏ</li>
+      <li><strong>Quản trị toàn diện — 1.5–4tr/tháng:</strong> tất cả gói cơ bản + check bảo mật chuyên sâu + quản lý GSC/GA + tối ưu tốc độ + hỗ trợ content + audit định kỳ</li>
+    </ul>
+
+    <p>Chi phí thấp hơn 1 IT inhouse, có hợp đồng cam kết SLA, và quan trọng nhất: <strong>không bị mất kiến thức khi 1 cá nhân nghỉ việc</strong>.</p>
+
+    <div class="cta-box">
+      <h3>Đang lo cho web doanh nghiệp?</h3>
+      <p>Inbox Leo qua Zalo, mình sẽ check sơ trạng thái web hiện tại miễn phí và tư vấn gói bảo trì phù hợp.</p>
+      <a href="https://zalo.me/0779854336" class="btn btn-primary" target="_blank">💬 Nhắn Zalo với Leo →</a>
+      <a href="/#contact" class="btn btn-ghost">Gửi email</a>
+    </div>
+
+    <div class="author-card">
+      <div class="author-avatar">L</div>
+      <div>
+        <div class="author-name">Leo — Leo Studio</div>
+        <div class="author-bio">AI-Native Next.js Developer. Chuyên xây web app + chatbot AI cho doanh nghiệp vừa và nhỏ tại Việt Nam. 4 sản phẩm live production, 20+ dự án đã triển khai.</div>
+      </div>
+    </div>
+
+    <div class="related">
+      <h2>Bài viết liên quan</h2>
+      <div class="related-grid">
+        <a href="nextjs-vs-wordpress-cho-khach-viet.html" class="related-card">
+          <div class="related-card-tag">Tech cho SMB</div>
+          <div class="related-card-title">Next.js hay WordPress? Phân tích thật cho khách Việt</div>
+        </a>
+        <a href="cach-bao-gia-website-khach-viet.html" class="related-card">
+          <div class="related-card-tag">Kinh nghiệm freelance</div>
+          <div class="related-card-title">Cách báo giá website 15–30tr mà khách Việt không mặc cả</div>
+        </a>
+      </div>
+    </div>
+
+  </article>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div>© 2026 — Leo · AI × Web Studio · Next.js 16 + Gemini</div>
+    <div class="socials">
+      <a href="/#projects">Projects</a>
+      <a href="/#stack">Stack</a>
+      <a href="/#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<a href="https://zalo.me/0779854336" target="_blank" rel="noopener" id="ai-fab" aria-label="Nhắn Zalo cho Leo">
+  <span class="ai-fab-icon">💬</span>
+  <span class="ai-fab-label">Nhắn Zalo</span>
+</a>
+
+</body>
+</html>
